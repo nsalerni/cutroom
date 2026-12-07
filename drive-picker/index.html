@@ -1,0 +1,68 @@
+<!doctype html>
+<!--
+  Cutroom's Google Drive folder picker. The app opens this page in a sign-in sheet (ASWebAuthenticationSession) with
+  what it needs in the fragment, which the browser never sends to a server:
+    #token=<access token, drive.file>&key=<browser API key>&app=<Cloud project number>&scheme=sharpcut
+  It shows Google's picker for folders and goes back to the app on
+    sharpcut://drive-folder?id=<folder id>&name=<folder name>   (picked)
+    sharpcut://drive-folder?cancel=1                           (closed)
+    sharpcut://drive-folder?error=<why>                         (failed)
+  Published at https://nsalerni.github.io/cutroom/drive-picker/ (DrivePickerURL in project.yml).
+-->
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<title>Choose a Drive folder</title>
+<style>
+  :root { color-scheme: light dark; }
+  body { margin: 0; padding: 32px 20px; font: 17px -apple-system, system-ui, sans-serif; background: #fff; color: #111; text-align: center; }
+  @media (prefers-color-scheme: dark) { body { background: #000; color: #eee; } }
+  p { color: #888; }
+</style>
+</head>
+<body>
+<p id="msg">Opening Google Drive…</p>
+<script>
+  const params = new URLSearchParams(location.hash.slice(1));
+  // The token leaves the address bar and the history as soon as it's read.
+  history.replaceState(null, '', location.pathname);
+  const scheme = /^[a-z][a-z0-9+.-]*$/i.test(params.get('scheme') || '') ? params.get('scheme') : 'sharpcut';
+
+  function back(query) { location.href = scheme + '://drive-folder?' + new URLSearchParams(query).toString(); }
+  function fail(why) { back({ error: why }); }
+
+  function show() {
+    const G = google.picker;
+    const folders = () => new G.DocsView(G.ViewId.FOLDERS)
+      .setIncludeFolders(true)
+      .setSelectFolderEnabled(true)
+      .setMimeTypes('application/vnd.google-apps.folder');
+    const builder = new G.PickerBuilder()
+      .setOAuthToken(params.get('token'))
+      .setDeveloperKey(params.get('key'))
+      .setAppId(params.get('app'))
+      .setTitle('Choose a folder for your videos')
+      .addView(folders().setParent('root'))
+      .addView(folders().setEnableDrives(true))
+      .enableFeature(G.Feature.SUPPORT_DRIVES)
+      .setCallback(data => {
+        if (data.action === G.Action.PICKED && data.docs && data.docs.length) {
+          back({ id: data.docs[0].id, name: data.docs[0].name || '' });
+        } else if (data.action === G.Action.CANCEL) {
+          back({ cancel: '1' });
+        }
+      });
+    document.getElementById('msg').textContent = '';
+    builder.build().setVisible(true);
+  }
+
+  function loaded() {
+    if (!params.get('token') || !params.get('key')) { fail('missing token or key'); return; }
+    gapi.load('picker', { callback: show, onerror: () => fail('picker did not load'), timeout: 15000, ontimeout: () => fail('picker timed out') });
+  }
+</script>
+<script src="https://apis.google.com/js/api.js" onload="loaded()" onerror="fail('Google did not load')"></script>
+</body>
+</html>
