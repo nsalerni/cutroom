@@ -1,0 +1,168 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Send feedback · Cutroom</title>
+  <meta name="description" content="Report a bug in Cutroom or tell us what you'd like it to do.">
+  <meta name="theme-color" content="#09090b">
+  <meta name="color-scheme" content="dark">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600&family=Geist+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <style>
+    /* The same dark panels as the rest of the site. This page stands alone: the feedback Worker serves it too. */
+    :root {
+      --bg: #09090b;
+      --panel: #111114;
+      --panel-2: #19191d;
+      --line: rgba(255, 255, 255, 0.08);
+      --line-strong: rgba(255, 255, 255, 0.16);
+      --text: #f5f5f7;
+      --text-2: #a9a9b4;
+      --text-3: #83838f;
+      --cut: #ff5d6c;
+      --cut-solid: #d92f43;
+      --sans: "Geist", -apple-system, BlinkMacSystemFont, "SF Pro Text", "Helvetica Neue", sans-serif;
+      --mono: "Geist Mono", ui-monospace, "SF Mono", Menlo, monospace;
+      color-scheme: dark;
+    }
+    * { box-sizing: border-box; }
+    body { margin: 0; background: var(--bg); color: var(--text); font-family: var(--sans); font-size: 1rem; line-height: 1.55; -webkit-font-smoothing: antialiased; }
+    a { color: var(--text); text-underline-offset: 4px; }
+    .top { border-bottom: 1px solid var(--line); }
+    .top-inner { max-width: 640px; margin: 0 auto; padding: 16px 22px; display: flex; align-items: center; justify-content: space-between; }
+    .wordmark { font-weight: 600; letter-spacing: -0.01em; text-decoration: none; font-size: 1.0625rem; }
+    .top a.back { color: var(--text-2); font-size: 0.875rem; text-decoration: none; }
+    .top a.back:hover { color: var(--text); }
+    main { max-width: 640px; margin: 0 auto; padding: 56px 22px 80px; }
+    .eyebrow { font-family: var(--mono); font-size: 0.75rem; letter-spacing: 0.08em; text-transform: uppercase; color: var(--cut); margin: 0 0 14px; }
+    h1 { font-size: clamp(1.9rem, 5vw, 2.5rem); line-height: 1.1; letter-spacing: -0.03em; font-weight: 600; margin: 0 0 14px; text-wrap: balance; }
+    .lede { color: var(--text-2); margin: 0 0 36px; max-width: 52ch; }
+    form { background: var(--panel); border: 1px solid var(--line); border-radius: 20px; padding: 26px; display: grid; gap: 24px; }
+    fieldset { border: 0; padding: 0; margin: 0; min-width: 0; }
+    legend, label.field { display: block; font-size: 0.875rem; font-weight: 500; margin: 0 0 10px; padding: 0; }
+    .optional { color: var(--text-3); font-weight: 400; }
+    .kinds { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; }
+    .kinds label { position: relative; display: block; cursor: pointer; }
+    .kinds input { position: absolute; opacity: 0; inset: 0; margin: 0; cursor: pointer; }
+    .kinds span { display: block; text-align: center; padding: 11px 8px; border-radius: 12px; border: 1px solid var(--line-strong); background: var(--panel-2); color: var(--text-2); font-size: 0.9375rem; font-weight: 500; transition: border-color 0.15s, color 0.15s, background 0.15s; }
+    .kinds input:checked + span { border-color: var(--text); color: var(--text); background: #222227; }
+    .kinds input:focus-visible + span { outline: 2px solid var(--cut); outline-offset: 2px; }
+    textarea, input[type="email"] { width: 100%; font: inherit; color: var(--text); background: var(--bg); border: 1px solid var(--line-strong); border-radius: 12px; padding: 12px 14px; }
+    textarea { min-height: 170px; resize: vertical; }
+    textarea:focus, input[type="email"]:focus { outline: 2px solid var(--cut); outline-offset: 1px; border-color: transparent; }
+    ::placeholder { color: var(--text-3); }
+    .hint { color: var(--text-3); font-size: 0.8125rem; margin: 8px 0 0; }
+    .trap { position: absolute; left: -9999px; width: 1px; height: 1px; overflow: hidden; }
+    .send { display: flex; align-items: center; gap: 16px; flex-wrap: wrap; }
+    button { font: inherit; font-weight: 600; color: #fff; background: var(--cut-solid); border: 0; border-radius: 12px; padding: 12px 22px; cursor: pointer; }
+    button:hover { background: #e63a4f; }
+    button:disabled { opacity: 0.55; cursor: default; }
+    button:focus-visible { outline: 2px solid var(--text); outline-offset: 2px; }
+    .status { font-size: 0.9375rem; color: var(--text-2); margin: 0; }
+    .status.problem { color: var(--cut); }
+    .done { background: var(--panel); border: 1px solid var(--line); border-radius: 20px; padding: 34px 26px; }
+    .done h2 { margin: 0 0 8px; font-size: 1.375rem; letter-spacing: -0.02em; }
+    .done p { margin: 0 0 18px; color: var(--text-2); }
+    .done button { background: var(--panel-2); border: 1px solid var(--line-strong); color: var(--text); }
+    .fine { color: var(--text-3); font-size: 0.8125rem; margin: 22px 2px 0; }
+    [hidden] { display: none !important; }
+    @media (max-width: 460px) { form { padding: 20px; } main { padding-top: 40px; } }
+    @media (prefers-reduced-motion: reduce) { * { transition: none !important; } }
+  </style>
+</head>
+<body>
+  <div class="top">
+    <div class="top-inner">
+      <a class="wordmark" href="https://nsalerni.github.io/cutroom/">Cutroom</a>
+      <a class="back" href="https://nsalerni.github.io/cutroom/support/">Support</a>
+    </div>
+  </div>
+  <main>
+    <p class="eyebrow">Feedback</p>
+    <h1>Something broke, or something's missing?</h1>
+    <p class="lede">Tell us here. For a bug, say what you did, what you expected and what happened. In the app, Settings &gt; Send feedback sends the same thing with your app version filled in.</p>
+
+    <form id="form" method="post" action="https://cutroom-feedback.grok-bot-connector.workers.dev/api/feedback">
+      <fieldset>
+        <legend>What is it?</legend>
+        <div class="kinds">
+          <label><input type="radio" name="kind" value="bug" checked><span>A bug</span></label>
+          <label><input type="radio" name="kind" value="idea"><span>An idea</span></label>
+          <label><input type="radio" name="kind" value="other"><span>Other</span></label>
+        </div>
+      </fieldset>
+      <div>
+        <label class="field" for="message">Your message</label>
+        <textarea id="message" name="message" required maxlength="5000" placeholder="I tapped Auto Cut on a 4 minute video, and it stopped halfway."></textarea>
+      </div>
+      <div>
+        <label class="field" for="email">Email <span class="optional">(only if you want a reply)</span></label>
+        <input id="email" name="email" type="email" autocomplete="email" maxlength="200" placeholder="you@example.com">
+      </div>
+      <div class="trap" aria-hidden="true">
+        <label for="website">Leave this empty</label>
+        <input id="website" name="website" type="text" tabindex="-1" autocomplete="off">
+      </div>
+      <div class="send">
+        <button id="send" type="submit">Send feedback</button>
+        <p id="status" class="status" role="status" aria-live="polite"></p>
+      </div>
+    </form>
+
+    <div id="done" class="done" hidden>
+      <h2 id="done-title" tabindex="-1">Thanks, we got it.</h2>
+      <p>We read everything that comes in. If you left an email address, we'll write back there.</p>
+      <button id="again" type="button">Send another</button>
+    </div>
+
+    <p class="fine">We keep what you write here, and your email address if you give one, to answer you and fix the problem. Nothing else is collected. <a href="https://nsalerni.github.io/cutroom/privacy/">Privacy policy</a></p>
+  </main>
+
+  <script>
+    (function () {
+      var form = document.getElementById("form"), send = document.getElementById("send"), status = document.getElementById("status");
+      var done = document.getElementById("done"), again = document.getElementById("again");
+      // A link can pick the kind: /feedback/?kind=idea
+      var asked = new URLSearchParams(location.search).get("kind");
+      var pick = asked && form.querySelector('input[name="kind"][value="' + asked.replace(/[^a-z]/g, "") + '"]');
+      if (pick) pick.checked = true;
+
+      form.addEventListener("submit", function (event) {
+        event.preventDefault();
+        var data = Object.fromEntries(new FormData(form));
+        data.source = "web";
+        send.disabled = true;
+        status.className = "status";
+        status.textContent = "Sending…";
+        fetch(form.action, { method: "POST", headers: { "content-type": "application/json" }, body: JSON.stringify(data) })
+          .then(function (response) { return response.json().catch(function () { return {}; }).then(function (body) { return { ok: response.ok && body.ok, error: body.error }; }); })
+          .then(function (result) {
+            send.disabled = false;
+            if (!result.ok) {
+              status.className = "status problem";
+              status.textContent = result.error || "That didn't send. Try again in a minute.";
+              return;
+            }
+            status.textContent = "";
+            form.reset();
+            form.hidden = true;
+            done.hidden = false;
+            document.getElementById("done-title").focus();
+          })
+          .catch(function () {
+            send.disabled = false;
+            status.className = "status problem";
+            status.textContent = "That didn't send. Check your connection and try again.";
+          });
+      });
+      again.addEventListener("click", function () {
+        done.hidden = true;
+        form.hidden = false;
+        document.getElementById("message").focus();
+      });
+    })();
+  </script>
+</body>
+</html>
