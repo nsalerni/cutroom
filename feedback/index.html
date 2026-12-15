@@ -7,6 +7,7 @@
   <meta name="description" content="Report a bug in Cutroom or tell us what you'd like it to do.">
   <meta name="theme-color" content="#09090b">
   <meta name="color-scheme" content="dark">
+  <link rel="icon" type="image/png" href="https://nsalerni.github.io/cutroom/assets/favicon.png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600&family=Geist+Mono:wght@400;500&display=swap" rel="stylesheet">
@@ -31,10 +32,13 @@
     body { margin: 0; background: var(--bg); color: var(--text); font-family: var(--sans); font-size: 1rem; line-height: 1.55; -webkit-font-smoothing: antialiased; }
     a { color: var(--text); text-underline-offset: 4px; }
     .top { border-bottom: 1px solid var(--line); }
-    .top-inner { max-width: 640px; margin: 0 auto; padding: 16px 22px; display: flex; align-items: center; justify-content: space-between; }
-    .wordmark { font-weight: 600; letter-spacing: -0.01em; text-decoration: none; font-size: 1.0625rem; }
-    .top a.back { color: var(--text-2); font-size: 0.875rem; text-decoration: none; }
-    .top a.back:hover { color: var(--text); }
+    .top-inner { max-width: 640px; margin: 0 auto; padding: 0 22px; height: 62px; display: flex; align-items: center; justify-content: space-between; gap: 12px; }
+    .wordmark { display: inline-flex; align-items: center; gap: 10px; font-weight: 600; letter-spacing: -0.02em; text-decoration: none; }
+    .wordmark img { width: 28px; height: 28px; border-radius: 7px; display: block; }
+    .top nav { display: flex; align-items: center; gap: 2px; font-size: 0.875rem; }
+    .top nav a { color: var(--text-2); text-decoration: none; padding: 7px 11px; border-radius: 8px; }
+    .top nav a:hover { color: var(--text); }
+    .top nav a[aria-current] { color: var(--text); background: rgba(255, 255, 255, 0.07); }
     main { max-width: 640px; margin: 0 auto; padding: 56px 22px 80px; }
     .eyebrow { font-family: var(--mono); font-size: 0.75rem; letter-spacing: 0.08em; text-transform: uppercase; color: var(--cut); margin: 0 0 14px; }
     h1 { font-size: clamp(1.9rem, 5vw, 2.5rem); line-height: 1.1; letter-spacing: -0.03em; font-weight: 600; margin: 0 0 14px; text-wrap: balance; }
@@ -68,17 +72,21 @@
     .done button { background: var(--panel-2); border: 1px solid var(--line-strong); color: var(--text); }
     .fine { color: var(--text-3); font-size: 0.8125rem; margin: 22px 2px 0; }
     [hidden] { display: none !important; }
-    @media (max-width: 460px) { form { padding: 20px; } main { padding-top: 40px; } }
+    @media (max-width: 460px) { form { padding: 20px; } main { padding-top: 40px; } .top-inner { padding: 0 16px; } .top nav { font-size: 0.8125rem; } .top nav a { padding: 6px 8px; } }
     @media (prefers-reduced-motion: reduce) { * { transition: none !important; } }
   </style>
 </head>
 <body>
-  <div class="top">
+  <header class="top">
     <div class="top-inner">
-      <a class="wordmark" href="https://nsalerni.github.io/cutroom/">Cutroom</a>
-      <a class="back" href="https://nsalerni.github.io/cutroom/support/">Support</a>
+      <a class="wordmark" href="https://nsalerni.github.io/cutroom/"><img src="https://nsalerni.github.io/cutroom/assets/icon-128.webp" width="28" height="28" alt=""><span>Cutroom</span></a>
+      <nav aria-label="Site">
+        <a href="https://nsalerni.github.io/cutroom/support/">Support</a>
+        <a href="https://nsalerni.github.io/cutroom/feedback/" aria-current="page">Feedback</a>
+        <a href="https://nsalerni.github.io/cutroom/privacy/">Privacy</a>
+      </nav>
     </div>
-  </div>
+  </header>
   <main>
     <p class="eyebrow">Feedback</p>
     <h1>Something broke, or something's missing?</h1>
