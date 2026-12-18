@@ -13,8 +13,8 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600&family=Geist+Mono:wght@400;500&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="../assets/pages.css">
-  <link rel="stylesheet" href="../assets/tutorials.css?v=2">
-  <script defer src="../assets/tutorials.js?v=2"></script>
+  <link rel="stylesheet" href="../assets/tutorials.css?v=3">
+  <script defer src="../assets/tutorials.js?v=3"></script>
   <link rel="canonical" href="https://cutroomstudios.com/tutorials/">
   <meta property="og:url" content="https://cutroomstudios.com/tutorials/">
   <meta property="og:image" content="https://cutroomstudios.com/assets/photos/cutting-table.jpg">
@@ -35,26 +35,44 @@
   <main>
     <div id="guides" tabindex="-1">
       <h1>Cutroom tutorials</h1>
-      <nav class="start" aria-label="Start here"><a class="card first-video" href="#first-video">
-          <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="5" width="14" height="14" rx="4"/><path d="m16 10 5-3v10l-5-3"/></svg>
-          <span><strong>Make your first video</strong><small>Record, trim and save a take.</small></span>
-        </a><a class="card remix" href="#remix">
-          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6h2c5 0 8 12 13 12h3m-3-3 3 3-3 3M3 18h2c2 0 3-1 4-3m6-6c1-2 2-3 4-3h2m-3-3 3 3-3 3"/></svg>
-          <span><strong>Make your first Remix</strong><small>Try two different openings.</small></span>
-        </a><a class="card auto-cut" href="#auto-cut">
-          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m3 19 10-10 3 3L6 22zM10 12l3 3M6 3v5M3.5 5.5h5M18 2v5M15.5 4.5h5M19 15v5M16.5 17.5h5"/></svg>
-          <span><strong>Auto Cut your video</strong><small>Trim pauses and filler words.</small></span>
-        </a><a class="card photos" href="#photos">
-          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 15V2m-5 5 5-5 5 5M5 10H3v9a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2v-9h-2"/></svg>
-          <span><strong>Export your video</strong><small>Save a finished video to Photos.</small></span>
-        </a></nav>
+      <h2 id="getting-started">Getting started</h2>
+      <nav class="start" aria-labelledby="getting-started"><a class="card first-video" href="#first-video">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="5" width="14" height="14" rx="4"/><path d="m16 10 5-3v10l-5-3"/></svg>
+            <span><strong>Make your first video</strong><small>Record, trim and save a take.</small></span>
+          </a><a class="card remix" href="#remix">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6h2c5 0 8 12 13 12h3m-3-3 3 3-3 3M3 18h2c2 0 3-1 4-3m6-6c1-2 2-3 4-3h2m-3-3 3 3-3 3"/></svg>
+            <span><strong>Make your first Remix</strong><small>Try two different openings.</small></span>
+          </a><a class="card auto-cut" href="#auto-cut">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m3 19 10-10 3 3L6 22zM10 12l3 3M6 3v5M3.5 5.5h5M18 2v5M15.5 4.5h5M19 15v5M16.5 17.5h5"/></svg>
+            <span><strong>Auto Cut your video</strong><small>Trim pauses and filler words.</small></span>
+          </a><a class="card photos" href="#photos">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 15V2m-5 5 5-5 5 5M5 10H3v9a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2v-9h-2"/></svg>
+            <span><strong>Export your video</strong><small>Save a finished video to Photos.</small></span>
+          </a></nav>
+      <h2 id="editing-sharing">Editing and sharing</h2>
+      <nav class="start" aria-labelledby="editing-sharing"><a class="card import" href="#import">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2v12m-5-5 5 5 5-5M3 13v6a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2v-6"/></svg>
+            <span><strong>Import an existing video</strong><small>Use clips from Photos.</small></span>
+          </a><a class="card split" href="#split">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="5.5" cy="6" r="3"/><circle cx="5.5" cy="18" r="3"/><path d="m8 8 13 12M8 16 21 4"/></svg>
+            <span><strong>Edit your cuts manually</strong><small>Trim a clip or cut out a mistake.</small></span>
+          </a><a class="card captions" href="#captions">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="4"/><path d="M6 11h3m3 0h6M6 15h6m3 0h3"/></svg>
+            <span><strong>Add captions and text</strong><small>Add words as you speak.</small></span>
+          </a><a class="card batch-export" href="#batch-export">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 19H6a5 5 0 0 1-1-10 7 7 0 0 1 13-1 5.5 5.5 0 0 1 0 11h-3M12 22V11m-4 4 4-4 4 4"/></svg>
+            <span><strong>Save a batch to Google Drive</strong><small>Upload several videos at once.</small></span>
+          </a></nav>
       <details id="more">
         <summary>More guides</summary>
         <div class="search" hidden>
-          <input type="search" aria-label="Search more guides" placeholder="Search guides, e.g. captions or Google Drive">
+          <input type="search" aria-label="Search all tutorials" placeholder="Search all tutorials">
           <span role="status"></span>
         </div>
-        <div class="topics"><section id="topic-record-import"><h2>Record &amp; import</h2><a href="#camera">Film hands-free, zoom or flip the camera</a><a href="#retouch">Adjust skin smoothing and teeth whitening</a><a href="#import">Import separate videos or combine clips</a><a href="#upload">Mix saved footage with a new recording</a><a href="#share-in">Send footage from Photos to Cutroom</a></section><section id="topic-auto-cut-editing"><h2>Auto Cut &amp; editing</h2><a href="#restore-a-word">Restore a clipped word or undo an edit</a><a href="#split">Trim, split or delete part of a clip</a><a href="#arrange">Move clips and add another take</a><a href="#captions">Add captions to your video</a><a href="#overlay">Put a text hook over the opening</a></section><section id="topic-remix"><h2>Remix</h2><a href="#remix-count">Choose how many remixes to make</a><a href="#remix-variety">Shuffle clips or turn a middle into a hook</a><a href="#reuse">Replace a take or reuse a batch</a></section><section id="topic-drafts-batches"><h2>Drafts &amp; batches</h2><a href="#drafts">Find, rename or duplicate a draft</a><a href="#batch-cut">Auto Cut several drafts at once</a><a href="#storage">Delete drafts and free up space</a></section><section id="topic-export-share"><h2>Export &amp; share</h2><a href="#background">Prepare exports while you work</a><a href="#share">Share to TikTok, Messages or AirDrop</a><a href="#google-drive">Save to Google Drive or change folders</a><a href="#batch-export">Export several videos at once</a><a href="#retry">Retry a failed upload or cut</a></section><section id="topic-plans-help"><h2>Plans &amp; help</h2><a href="#plans">Check your allowance or change plans</a><a href="#extra-cuts">Add 25 extra Auto Cuts</a><a href="#restore">Restore a plan or missing cuts</a><a href="#feedback">Send feedback or report a bug</a></section></div>
+        <div class="topics">
+          <section id="illustrated" hidden><h2>Step-by-step tutorials</h2><a href="#first-video">Make your first video</a><a href="#remix">Make your first Remix</a><a href="#auto-cut">Auto Cut your video</a><a href="#photos">Export your video</a><a href="#import">Import an existing video</a><a href="#split">Edit your cuts manually</a><a href="#captions">Add captions and text</a><a href="#batch-export">Save a batch to Google Drive</a></section>
+          <section id="topic-record-import"><h2>Record &amp; import</h2><a href="#camera">Film hands-free, zoom or flip the camera</a><a href="#retouch">Adjust skin smoothing and teeth whitening</a><a href="#upload">Mix saved footage with a new recording</a><a href="#share-in">Send footage from Photos to Cutroom</a></section><section id="topic-auto-cut-editing"><h2>Auto Cut &amp; editing</h2><a href="#restore-a-word">Restore a clipped word or undo an edit</a><a href="#arrange">Move clips and add another take</a><a href="#overlay">Put a text hook over the opening</a></section><section id="topic-remix"><h2>Remix</h2><a href="#remix-count">Choose how many remixes to make</a><a href="#remix-variety">Shuffle clips or turn a middle into a hook</a><a href="#reuse">Replace a take or reuse a batch</a></section><section id="topic-drafts-batches"><h2>Drafts &amp; batches</h2><a href="#drafts">Find, rename or duplicate a draft</a><a href="#batch-cut">Auto Cut several drafts at once</a><a href="#storage">Delete drafts and free up space</a></section><section id="topic-export-share"><h2>Export &amp; share</h2><a href="#background">Prepare exports while you work</a><a href="#share">Share to TikTok, Messages or AirDrop</a><a href="#google-drive">Save to Google Drive or change folders</a><a href="#retry">Retry a failed upload or cut</a></section><section id="topic-plans-help"><h2>Plans &amp; help</h2><a href="#plans">Check your allowance or change plans</a><a href="#extra-cuts">Add 25 extra Auto Cuts</a><a href="#restore">Restore a plan or missing cuts</a><a href="#feedback">Send feedback or report a bug</a></section>
+        </div>
       </details>
       <p class="help">Need a hand? <a href="../feedback/">Ask a question</a></p>
     </div>
@@ -115,13 +133,31 @@
 <a class="back" href="#guides">All tutorials</a></article>
 <article class="guide" id="import" tabindex="-1">
 <a class="back" href="#guides">All tutorials</a>
-<h1>Import separate videos or combine clips</h1>
+<h1>Import an existing video</h1>
+<p class="hint">5 steps · Look for the yellow outline.</p>
 <ol>
-<li><div>Open <strong>Drafts</strong> and tap <strong>Import</strong>.</div></li>
-<li><div>Choose <strong>Each clip its own video</strong> for separate posts. Choose <strong>Merge clips into one video</strong> for one timeline.</div></li>
-<li><div>Select videos in Photos in the order you want them to play. Confirm your selection and open the new draft or drafts.</div></li>
+<li><div>Open <strong>Drafts</strong> and tap <strong>Import</strong> at the top right.</div><div class="shot" aria-hidden="true" style="aspect-ratio:402/115">
+        <img src="../assets/steps/import-button.jpg" alt="" loading="lazy" width="663" height="1442" style="top:-43.478%">
+        <span class="box" style="left:85.572%;top:30.435%;width:20.896%;height:40.000%"></span>
+      </div></li>
+<li><div><strong>Choose how to import.</strong> For one clip or separate posts, tap <strong>Each clip its own video</strong>. To put several clips on one timeline, tap <strong>Merge clips into one video</strong>.</div><div class="shot" aria-hidden="true" style="aspect-ratio:402/210">
+        <img src="../assets/steps/import-options.jpg" alt="" loading="lazy" width="663" height="1442" style="top:-20.000%">
+        <span class="box" style="left:63.930%;top:46.190%;width:65.920%;height:74.762%"></span>
+      </div></li>
+<li><div><strong>Pick your videos</strong> in Photos. For a merged video, tap the clips in playback order. The blue numbers show which comes first.</div><div class="shot" aria-hidden="true" style="aspect-ratio:402/157">
+        <img src="../assets/steps/import-order.jpg" alt="" loading="lazy" width="663" height="1442" style="top:-81.529%">
+        <span class="box" style="left:47.761%;top:82.166%;width:44.776%;height:27.389%"></span>
+      </div></li>
+<li><div><strong>Tap the blue checkmark</strong> in the top right to bring your selection into Cutroom.</div><div class="shot" aria-hidden="true" style="aspect-ratio:402/97">
+        <img src="../assets/steps/import-order.jpg" alt="" loading="lazy" width="663" height="1442" style="top:-44.330%">
+        <span class="circle" style="left:90.547%;top:58.763%;width:14.677%;height:60.825%"></span>
+      </div></li>
+<li><div><strong>Open the new draft</strong> and press play. You can <a href="#arrange">reorder the clips</a> or <a href="#auto-cut">run Auto Cut</a>.</div><div class="shot" aria-hidden="true" style="aspect-ratio:402/241">
+        <img src="../assets/steps/import-draft.jpg" alt="" loading="lazy" width="663" height="1442" style="top:-68.880%">
+        <span class="box" style="left:50.000%;top:65.145%;width:94.527%;height:46.888%"></span>
+      </div></li>
 </ol>
-<p class="tip">To start a cut automatically, turn on <strong>Settings &gt; Cut on import</strong> before importing. Each draft that starts cutting uses an Auto Cut. Leave it off to review the footage first.</p>
+<p class="tip">To review footage before using a cut, leave <strong>Settings &gt; Cut on import</strong> off. When it's on, each draft that starts cutting uses one Auto Cut.</p>
 <a class="back" href="#guides">All tutorials</a></article>
 <article class="guide" id="upload" tabindex="-1">
 <a class="back" href="#guides">All tutorials</a>
@@ -175,12 +211,33 @@
 <a class="back" href="#guides">All tutorials</a></article>
 <article class="guide" id="split" tabindex="-1">
 <a class="back" href="#guides">All tutorials</a>
-<h1>Trim, split or delete part of a clip</h1>
+<h1>Edit your cuts manually</h1>
+<p class="hint">6 steps · Look for the yellow outline.</p>
 <ol>
-<li><div>Tap a clip and drag an edge inward to shorten the beginning or end.</div></li>
-<li><div>To remove a mistake in the middle, slide the timeline until the playhead is at the start of the mistake. Tap <strong>Split</strong>.</div></li>
-<li><div>Move to the end of the mistake and tap <strong>Split</strong> again. Tap the piece between the two splits, then <strong>Delete</strong>.</div></li>
-<li><div>Play across the join. Tap <strong>Undo</strong> if you need another try.</div></li>
+<li><div><strong>Trim an end.</strong> Open a draft and tap a clip in the timeline. Drag a white handle inward to shorten it. Drag it back out to <a href="#restore-a-word">restore a clipped word</a>. Tap the down arrow when done.</div><div class="shot" aria-hidden="true" style="aspect-ratio:402/249">
+        <img src="../assets/steps/trim-handle.jpg" alt="" loading="lazy" width="663" height="1442" style="top:-244.578%">
+        <span class="box" style="left:41.045%;top:42.972%;width:8.955%;height:30.522%"></span>
+      </div></li>
+<li><div><strong>Find a mistake in the middle.</strong> Pause and slide the timeline until the white line sits at the start of the mistake. Tap <strong>Split</strong>.</div><div class="shot" aria-hidden="true" style="aspect-ratio:402/249">
+        <img src="../assets/steps/split-start.jpg" alt="" loading="lazy" width="663" height="1442" style="top:-244.578%">
+        <span class="box" style="left:42.040%;top:80.321%;width:15.672%;height:26.104%"></span>
+      </div></li>
+<li><div><strong>Mark the other end.</strong> Move the white line to the end of the mistake and tap <strong>Split</strong> again. The button moves when a clip is selected.</div><div class="shot" aria-hidden="true" style="aspect-ratio:402/249">
+        <img src="../assets/steps/split-end.jpg" alt="" loading="lazy" width="663" height="1442" style="top:-244.578%">
+        <span class="box" style="left:56.219%;top:80.321%;width:15.672%;height:26.104%"></span>
+      </div></li>
+<li><div><strong>Tap the middle piece.</strong> Check that the white handles surround only the part you want to remove.</div><div class="shot" aria-hidden="true" style="aspect-ratio:402/252">
+        <img src="../assets/steps/split-middle.jpg" alt="" loading="lazy" width="663" height="1442" style="top:-240.476%">
+        <span class="box" style="left:43.035%;top:43.651%;width:25.871%;height:30.556%"></span>
+      </div></li>
+<li><div><strong>Tap Delete.</strong> The pieces on either side now play together.</div><div class="shot" aria-hidden="true" style="aspect-ratio:402/249">
+        <img src="../assets/steps/split-middle.jpg" alt="" loading="lazy" width="663" height="1442" style="top:-244.578%">
+        <span class="box" style="left:83.582%;top:80.321%;width:16.915%;height:26.104%"></span>
+      </div></li>
+<li><div><strong>Listen to the join.</strong> Slide back a little and press play. If you removed too much, tap the curved <strong>Undo</strong> arrow to the right of play.</div><div class="shot" aria-hidden="true" style="aspect-ratio:402/168">
+        <img src="../assets/steps/split-check.jpg" alt="" loading="lazy" width="663" height="1442" style="top:-363.690%">
+        <span class="circle" style="left:80.348%;top:18.452%;width:11.692%;height:27.976%"></span>
+      </div></li>
 </ol>
 <a class="back" href="#guides">All tutorials</a></article>
 <article class="guide" id="arrange" tabindex="-1">
@@ -194,12 +251,35 @@
 <a class="back" href="#guides">All tutorials</a></article>
 <article class="guide" id="captions" tabindex="-1">
 <a class="back" href="#guides">All tutorials</a>
-<h1>Add captions to your video</h1>
+<h1>Add captions and text</h1>
+<p class="hint">6 steps · Look for the yellow outline.</p>
 <ol>
-<li><div>Run <strong>Auto Cut</strong> so Cutroom has words to display.</div></li>
-<li><div>Tap <strong>Captions</strong> and choose <strong>Bold</strong>, <strong>Clean</strong> or <strong>Karaoke</strong>. Play the preview to check the words and timing.</div></li>
-<li><div>Export to include the captions in the video. To make a second copy without captions, choose <strong>Off</strong> and export again.</div></li>
+<li><div>Open a video after <a href="#auto-cut">Auto Cut</a>. Tap <strong>Captions</strong> below the timeline. If you see clip handles, tap the down arrow first.</div><div class="shot" aria-hidden="true" style="aspect-ratio:402/250">
+        <img src="../assets/steps/captions.jpg" alt="" loading="lazy" width="663" height="1442" style="top:-243.200%">
+        <span class="box" style="left:73.383%;top:80.400%;width:18.657%;height:26.000%"></span>
+      </div></li>
+<li><div><strong>Choose a style.</strong> Try <strong>Karaoke</strong> to highlight each word as you speak, or pick <strong>Bold</strong> or <strong>Clean</strong>.</div><div class="shot" aria-hidden="true" style="aspect-ratio:402/250">
+        <img src="../assets/steps/caption-style.jpg" alt="" loading="lazy" width="663" height="1442" style="top:-243.600%">
+        <span class="box" style="left:50.000%;top:76.800%;width:58.706%;height:18.800%"></span>
+      </div></li>
+<li><div><strong>Press play</strong> to check the words and timing. For captions alone, you can <a href="#photos">export your video</a> now.</div><div class="shot" aria-hidden="true" style="aspect-ratio:402/290">
+        <img src="../assets/steps/caption-example.jpg" alt="" loading="lazy" width="663" height="1442" style="top:-127.931%">
+        <span class="box" style="left:50.000%;top:42.069%;width:37.065%;height:17.931%"></span>
+      </div></li>
+<li><div><strong>Add an opening line.</strong> Tap <strong>Overlay</strong> to see a suggestion at the start of your video. If you already have an opening line, this opens its menu.</div><div class="shot" aria-hidden="true" style="aspect-ratio:402/250">
+        <img src="../assets/steps/overlay.jpg" alt="" loading="lazy" width="663" height="1442" style="top:-243.200%">
+        <span class="box" style="left:26.368%;top:80.400%;width:16.667%;height:26.000%"></span>
+      </div></li>
+<li><div><strong>Make it your own.</strong> Tap <strong>Overlay</strong> again to open the menu if needed. Choose <strong>Edit text</strong> or tap <strong>Try another</strong> for a new suggestion.</div><div class="shot" aria-hidden="true" style="aspect-ratio:402/232">
+        <img src="../assets/steps/overlay-menu.jpg" alt="" loading="lazy" width="663" height="1442" style="top:-268.534%">
+        <span class="box" style="left:50.000%;top:40.517%;width:59.453%;height:20.259%"></span>
+      </div></li>
+<li><div><strong>Type your line</strong> and tap <strong>Save</strong>. Play the opening again before exporting.</div><div class="shot" aria-hidden="true" style="aspect-ratio:402/223">
+        <img src="../assets/steps/overlay-text.jpg" alt="" loading="lazy" width="663" height="1442" style="top:-20.628%">
+        <span class="box" style="left:50.000%;top:65.471%;width:95.025%;height:28.700%"></span>
+      </div></li>
 </ol>
+<p class="tip">Your export includes the text you see. To make a copy without it, choose <strong>Captions &gt; Off</strong> and <strong>Overlay &gt; Remove</strong>, then export again.</p>
 <a class="back" href="#guides">All tutorials</a></article>
 <article class="guide" id="overlay" tabindex="-1">
 <a class="back" href="#guides">All tutorials</a>
@@ -359,12 +439,35 @@
 <a class="back" href="#guides">All tutorials</a></article>
 <article class="guide" id="batch-export" tabindex="-1">
 <a class="back" href="#guides">All tutorials</a>
-<h1>Export several videos at once</h1>
+<h1>Save a batch to Google Drive</h1>
+<p class="hint">6 steps · Look for the yellow outline.</p>
 <ol>
-<li><div>On Pro or Unlimited, open <strong>Drafts</strong>. Filter or search first, tap <strong>Select</strong>, then choose videos or tap <strong>Select All</strong> for the visible list.</div></li>
-<li><div>Check the selection count. Tap <strong>Photos</strong> or <strong>Drive</strong>. If Drive setup opens, finish it and tap <strong>Drive</strong> again to start the upload.</div></li>
-<li><div>Follow the progress card. Check the destination before deleting any drafts. If a video failed, <a href="#retry">retry just that video</a>.</div></li>
+<li><div><strong>Connect Google Drive.</strong> On Pro or Unlimited, open <strong>Settings</strong>, scroll down and tap <strong>Connect Google Drive</strong>. Sign in to the account you want to use. If your folder is already set, skip to step 4.</div><div class="shot" aria-hidden="true" style="aspect-ratio:402/165">
+        <img src="../assets/steps/drive-connect.jpg" alt="" loading="lazy" width="663" height="1442" style="top:-358.182%">
+        <span class="box" style="left:50.000%;top:39.394%;width:95.025%;height:38.788%"></span>
+      </div></li>
+<li><div><strong>Choose a folder.</strong> The default is <strong>Cutroom</strong>. To change it, tap <strong>Change folder</strong> or <strong>Choose folder</strong>. Open a folder Cutroom created or tap the folder with a plus sign to make one.</div><div class="shot" aria-hidden="true" style="aspect-ratio:402/284">
+        <img src="../assets/steps/drive-folder.jpg" alt="" loading="lazy" width="663" height="1442" style="top:-15.493%">
+        <span class="box" style="left:50.000%;top:71.831%;width:90.050%;height:20.070%"></span>
+      </div></li>
+<li><div><strong>Confirm the destination.</strong> Tap the blue <strong>Save to</strong> button with your folder's name. Cutroom remembers it for future exports.</div><div class="shot" aria-hidden="true" style="aspect-ratio:402/171">
+        <img src="../assets/steps/drive-confirm.jpg" alt="" loading="lazy" width="663" height="1442" style="top:-405.263%">
+        <span class="box" style="left:50.000%;top:66.667%;width:95.025%;height:38.012%"></span>
+      </div></li>
+<li><div><strong>Open Drafts.</strong> To see just your finished cuts, tap <strong>Cut</strong>. Then tap <strong>Select</strong> at the top right.</div><div class="shot" aria-hidden="true" style="aspect-ratio:402/237">
+        <img src="../assets/steps/batch-select.jpg" alt="" loading="lazy" width="663" height="1442" style="top:-18.143%">
+        <span class="box" style="left:64.179%;top:17.300%;width:21.393%;height:19.831%"></span>
+      </div></li>
+<li><div><strong>Pick your videos.</strong> Tap individual drafts or use <strong>Select All</strong> to choose every video in the filtered list.</div><div class="shot" aria-hidden="true" style="aspect-ratio:402/237">
+        <img src="../assets/steps/batch-all.jpg" alt="" loading="lazy" width="663" height="1442" style="top:-18.143%">
+        <span class="box" style="left:64.179%;top:17.300%;width:27.612%;height:19.831%"></span>
+      </div></li>
+<li><div><strong>Check the count and tap Drive.</strong> If Cutroom asks you to sign in, finish setup and tap <strong>Drive</strong> again. Follow the progress in Drafts and check your Drive folder before deleting any drafts.</div><div class="shot" aria-hidden="true" style="aspect-ratio:402/190">
+        <img src="../assets/steps/batch-drive.jpg" alt="" loading="lazy" width="663" height="1442" style="top:-355.789%">
+        <span class="box" style="left:65.423%;top:67.895%;width:12.189%;height:32.105%"></span>
+      </div></li>
 </ol>
+<p class="tip">If a file is missing, <a href="#retry">check the failed upload</a>. For a batch on your iPhone, choose <strong>Photos</strong> instead of <strong>Drive</strong> in step 6. You can also <a href="#google-drive">send one video to Drive</a>.</p>
 <a class="back" href="#guides">All tutorials</a></article>
 <article class="guide" id="retry" tabindex="-1">
 <a class="back" href="#guides">All tutorials</a>

@@ -15,7 +15,8 @@
     const terms = search.value.trim().toLowerCase().split(/\s+/).filter(Boolean);
     let count = 0;
     for (const {link, text} of guides) {
-      link.hidden = !terms.every(term => text.includes(term));
+      link.hidden = (!terms.length && link.parentElement.id === 'illustrated') ||
+        !terms.every(term => text.includes(term));
       if (!link.hidden) count++;
     }
     for (const topic of topics) topic.hidden = !topic.querySelector('a:not([hidden])');
