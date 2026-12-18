@@ -58,7 +58,14 @@ footer a:hover { color: var(--text); }
 
 @media (max-width: 460px) {
   main { padding-top: 40px; }
-  .top-inner { padding: 0 16px; }
-  .top nav { font-size: 0.8125rem; }
-  .top nav a { padding: 6px 8px; }
+}
+@media (max-width: 540px) {
+  .top-inner { padding: 0 12px; gap: 6px; }
+  .wordmark span { position: absolute; clip-path: inset(50%); }
+  .top nav { font-size: .8125rem; flex-wrap: wrap; justify-content: end; }
+  .top nav a { padding: 10px 6px; }
+}
+@media (max-width: 359px) {
+  .top-inner { padding: 0 8px; }
+  .top nav a { padding: 10px 4px; }
 }

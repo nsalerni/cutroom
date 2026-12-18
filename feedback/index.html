@@ -7,7 +7,7 @@
   <meta name="description" content="Report a bug in Cutroom or tell us what you'd like it to do.">
   <meta name="theme-color" content="#09090b">
   <meta name="color-scheme" content="dark">
-  <link rel="icon" type="image/png" href="https://nsalerni.github.io/cutroom/assets/favicon.png">
+  <link rel="icon" type="image/png" href="../assets/favicon.png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600&family=Geist+Mono:wght@400;500&display=swap" rel="stylesheet">
@@ -73,17 +73,31 @@
     .fine { color: var(--text-3); font-size: 0.8125rem; margin: 22px 2px 0; }
     [hidden] { display: none !important; }
     @media (max-width: 460px) { form { padding: 20px; } main { padding-top: 40px; } .top-inner { padding: 0 16px; } .top nav { font-size: 0.8125rem; } .top nav a { padding: 6px 8px; } }
+    @media (max-width: 540px) {
+      .top-inner { padding: 0 12px; gap: 6px; }
+      .wordmark span { position: absolute; clip-path: inset(50%); }
+      .top nav { font-size: .8125rem; flex-wrap: wrap; justify-content: end; }
+      .top nav a { padding: 10px 6px; }
+    }
+    @media (max-width: 359px) {
+      .top-inner { padding: 0 8px; }
+      .top nav a { padding: 10px 4px; }
+    }
     @media (prefers-reduced-motion: reduce) { * { transition: none !important; } }
   </style>
+  <link rel="canonical" href="https://cutroomstudios.com/feedback/">
+  <meta property="og:url" content="https://cutroomstudios.com/feedback/">
+  <meta property="og:image" content="https://cutroomstudios.com/assets/photos/cutting-table.jpg">
 </head>
 <body>
   <header class="top">
     <div class="top-inner">
-      <a class="wordmark" href="https://nsalerni.github.io/cutroom/"><img src="https://nsalerni.github.io/cutroom/assets/icon-128.webp" width="28" height="28" alt=""><span>Cutroom</span></a>
+      <a class="wordmark" href="../"><img src="../assets/icon-128.webp" width="28" height="28" alt=""><span>Cutroom</span></a>
       <nav aria-label="Site">
-        <a href="https://nsalerni.github.io/cutroom/support/">Support</a>
-        <a href="https://nsalerni.github.io/cutroom/feedback/" aria-current="page">Feedback</a>
-        <a href="https://nsalerni.github.io/cutroom/privacy/">Privacy</a>
+        <a href="../tutorials/">Tutorials</a>
+        <a href="../support/">Support</a>
+        <a href="../feedback/" aria-current="page">Feedback</a>
+        <a href="../privacy/">Privacy</a>
       </nav>
     </div>
   </header>
@@ -125,7 +139,7 @@
       <button id="again" type="button">Send another</button>
     </div>
 
-    <p class="fine">We keep what you write here, and your email address if you give one, to answer you and fix the problem. Nothing else is collected. <a href="https://nsalerni.github.io/cutroom/privacy/">Privacy policy</a></p>
+    <p class="fine">We keep what you write here, and your email address if you give one, to answer you and fix the problem. Nothing else is collected. <a href="../privacy/">Privacy policy</a></p>
   </main>
 
   <script>

@@ -1,0 +1,79 @@
+.top-inner, main, .footer-inner { max-width: 1080px; }
+main { padding-top: 32px; }
+.intro { display: flex; align-items: center; justify-content: space-between; gap: 20px; border-bottom: 1px solid var(--line-strong); }
+.intro > :first-child { padding: 30px 0 46px; }
+h1 { font-size: clamp(2.25rem, 5vw, 3.65rem); letter-spacing: -.05em; }
+.intro .lede { color: var(--text-2); }
+.screens {
+  display: flex; align-items: start; gap: 12px; width: 42%; height: 260px; padding: 18px 6px 0;
+  overflow: hidden; align-self: end; background: radial-gradient(ellipse at 50% 90%, #ff5d6c26, transparent 72%);
+}
+.screens img { width: calc((100% - 24px) / 3); border-radius: 2px; }
+.screens img:first-child { transform: translateY(34px) rotate(-5deg); }
+.screens img:last-child { transform: translateY(34px) rotate(5deg); }
+.library { display: grid; grid-template-columns: 24% 1fr; gap: 7%; margin-top: 42px; }
+.browse { position: sticky; top: 88px; align-self: start; }
+#search input {
+  width: 100%; padding: 12px 14px; background: var(--panel-2); font: inherit; line-height: 1.4;
+  border: 1px solid var(--line-strong); color: var(--text); border-radius: 12px;
+}
+#search input::placeholder { color: var(--text-2); }
+#search span:not(:empty) { display: block; margin-top: 12px; font-size: .9rem; color: var(--text-2); }
+.browse nav { display: grid; margin-top: 18px; }
+.browse a { padding: 10px 0; color: var(--text-2); text-decoration: none; }
+.browse a:hover, .browse a:focus-visible { color: var(--text); text-decoration: underline; }
+section, details { scroll-margin-top: 84px; }
+section { margin-bottom: 42px; }
+h2 { font-size: 1.4rem; border: 0; margin: 0 0 14px; padding: 0; }
+details { border-bottom: 1px solid var(--line); }
+.walkthrough { display: grid; grid-template-columns: minmax(0, 42%) 1fr; gap: 22px; align-items: start; }
+.walkthrough figure { margin: 0; text-align: center; }
+.walkthrough video { display: block; width: 100%; height: auto; margin: auto; background: var(--panel); border-radius: 14px; }
+.walkthrough figcaption { margin-top: 8px; color: var(--text-2); font-size: .8125rem; }
+@media (max-width: 640px) {
+  .walkthrough { grid-template-columns: 1fr; }
+  .walkthrough video { max-width: min(350px, 38svh); }
+}
+summary {
+  list-style: none; display: flex; align-items: center; justify-content: space-between; gap: 16px;
+  font-size: 1.0625rem; font-weight: 500; line-height: 1.4; padding: 17px 4px 17px 0; cursor: pointer;
+}
+summary::-webkit-details-marker { display: none; }
+summary::after {
+  content: ""; flex: none; width: 16px; height: 16px; background:
+  linear-gradient(currentColor,currentColor) center/100% 2px no-repeat,
+  linear-gradient(currentColor,currentColor) center/2px 100% no-repeat;
+  color: var(--text-2);
+}
+details[open] summary::after { background-size: 100% 2px, 0 0; color: var(--cut); }
+summary:hover, details[open] summary { color: var(--cut); }
+summary:focus-visible, input:focus-visible { outline: 2px solid white; outline-offset: 3px; }
+ol { padding-left: 1.5em; margin: 2px 0 0; max-width: 65ch; }
+li { padding: 0 0 0 6px; color: #c6c6cf; }
+li::before { content: none; }
+li::marker { color: var(--cut); font: .875rem var(--mono); }
+details p { padding: 12px 16px; margin: 16px 0 0; background: var(--panel); border-left: 2px solid var(--cut); }
+.permalink { display: inline-block; padding: 12px 0 18px; font-size: .875rem; color: var(--text-2); }
+.help { margin: 0; padding: 22px; background: var(--panel); border-radius: 14px; }
+.demo-note { margin: 0 0 22px; font-size: .875rem; }
+@media (max-width: 800px) {
+  .screens { height: 210px; }
+  .library { grid-template-columns: 1fr; gap: 32px; margin-top: 24px; }
+  .browse { position: static; }
+  .browse nav { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 16px; }
+  .browse a { font-size: .875rem; padding: 8px 12px; border: 1px solid var(--line-strong); border-radius: 24px; }
+}
+@media (max-width: 640px) {
+  main { padding: 0 18px 50px; }
+  .intro { display: block; }
+  .intro > :first-child { padding: 32px 0 0; }
+  .screens { width: 100%; max-width: 360px; height: 168px; margin: 0 auto; }
+  .screens img:first-child { transform: translateY(14px) rotate(-5deg); }
+  .screens img:last-child { transform: translateY(14px) rotate(5deg); }
+  .browse nav { gap: 6px; }
+  .browse a { padding: 9px 10px; }
+  h1 { margin-bottom: 10px; }
+  .intro .lede { font-size: 1rem; }
+  section { margin-bottom: 32px; }
+  summary { font-size: 1rem; }
+}

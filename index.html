@@ -4,11 +4,11 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Cutroom: Auto Cut Editor for iPhone</title>
-  <meta name="description" content="Film or import your talking-head video, tap Auto Cut, and Cutroom removes pauses, fillers, and botched retakes right on your iPhone.">
+  <meta name="description" content="Record or import a video on iPhone. Cutroom trims pauses and filler words, makes alternate edits with Remix, and lets you adjust every cut.">
   <meta property="og:title" content="Cutroom: Auto Cut Editor">
   <meta property="og:description" content="Film the messy take. Post the clean cut. On-device Auto Cut, Remix, Retouch, and Google Drive export for iPhone.">
   <meta property="og:type" content="website">
-  <meta property="og:image" content="https://nsalerni.github.io/cutroom/assets/photos/cutting-table.jpg">
+  <meta property="og:image" content="https://cutroomstudios.com/assets/photos/cutting-table.jpg">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="apple-itunes-app" content="app-id=6815785836">
   <meta name="theme-color" content="#09090b">
@@ -806,6 +806,11 @@
       vertical-align: 0.15em;
     }
 
+    .mix-choice { display: grid; gap: 4px; font-size: var(--t-13); color: var(--text-2); }
+    .mix-choice[hidden] { display: none; }
+    .mix-choice label { display: flex; justify-content: space-between; align-items: baseline; }
+    .mix-choice output { font-size: 1rem; font-weight: 600; color: var(--text); }
+    .mix-choice input { margin: 0; width: 100%; height: 32px; accent-color: var(--cut); }
     .mixer-grid {
       display: grid;
       grid-template-columns: repeat(auto-fill, minmax(104px, 1fr));
@@ -1286,9 +1291,17 @@
       .faq-grid { grid-template-columns: 1fr; gap: 32px; }
     }
 
+    .tutorial-link { color: var(--text); text-decoration: underline; text-underline-offset: 4px; }
+    @media (max-width: 800px) {
+      .nav-links a:not([href="tutorials/"]) { display: none; }
+      .topbar-inner { gap: 8px; }
+      .nav-links a { padding: 10px 4px; }
+    }
+    @media (max-width: 410px) {
+      .topbar-inner .wordmark span { position: absolute; clip-path: inset(50%); }
+    }
     @media (max-width: 640px) {
       .wrap { padding: 0 20px; }
-      .nav-links { display: none; }
       .hero-sub, .section-head p, .closing-inner p { font-size: var(--t-16); }
       .hero-actions { width: 100%; }
       .hero-actions .btn { flex: 1 1 auto; }
@@ -1320,7 +1333,16 @@
       .tiers { grid-template-columns: 1fr; }
       .closing-inner { padding: 48px 22px; }
     }
+    @media (max-width: 480px) {
+      .mixer-math { grid-template-columns: 1fr; gap: 8px; }
+      .mixer-part { flex-direction: row; align-items: center; justify-content: space-between; }
+      .stepper button { width: 40px; height: 38px; }
+      .stepper output { min-width: 28px; }
+      .mixer-total { margin-top: 6px; }
+    }
   </style>
+  <link rel="canonical" href="https://cutroomstudios.com/">
+  <meta property="og:url" content="https://cutroomstudios.com/">
 </head>
 <body>
   <svg width="0" height="0" style="position:absolute" aria-hidden="true">
@@ -1339,6 +1361,7 @@
       <nav class="nav-links" aria-label="Primary">
         <a href="#guide">How it works</a>
         <a href="#features">Features</a>
+        <a href="tutorials/">Tutorials</a>
         <a href="#pricing">Pricing</a>
         <a href="#faq">FAQ</a>
       </nav>
@@ -1356,7 +1379,7 @@
           <p class="eyebrow"><i aria-hidden="true"></i>Auto Cut editor for iPhone</p>
           <h1><span class="messy">Film the messy take.</span><br>Post the clean cut.</h1>
           <p class="hero-sub">
-            Cutroom listens to your talking-head video on your iPhone, cuts the dead air, fillers, and botched retakes in one tap, and leaves every cut editable.
+            Tap Auto Cut to trim pauses, filler words and false starts on your iPhone. You can adjust every cut before you share.
           </p>
           <div class="hero-actions">
             <a class="btn btn-primary" href="https://apps.apple.com/us/app/cutroom-auto-cut-editor/id6815785836" target="_blank" rel="noopener">
@@ -1427,7 +1450,7 @@
         <div class="section-head">
           <span class="label">How it works</span>
           <h2>Three steps from raw take to posted video.</h2>
-          <p>Film, tap once, export. Each step is one screen in the app.</p>
+          <p>Follow along on your iPhone. <a class="tutorial-link" href="tutorials/#first-video">Make your first video</a></p>
         </div>
 
         <div class="steps">
@@ -1459,7 +1482,7 @@
             <div class="step-text">
               <span class="step-n">03</span>
               <h3>Export to Photos or Google Drive</h3>
-              <p>Pick 720p, 1080p, or 4K. Save to Photos, share to TikTok, or upload to your Cutroom folder in Google Drive while you get on with something else.</p>
+              <p>Save to Photos, share to TikTok, or upload to Google Drive. Export up to 1080p on any plan or up to 4K on Pro and Unlimited.</p>
               <p class="step-note">Ten videos to get out? Tap Select in Drafts and export the batch.</p>
             </div>
             <figure class="step-shot">
@@ -1481,8 +1504,8 @@
         <div class="bento">
           <article class="card tile tile-remix">
             <div class="tile-copy">
-              <h3>Film three hooks once. Get every combination cut.</h3>
-              <p>In Remix, record your hooks, middles, and CTAs as separate pieces. Cutroom builds a draft for every combination, runs Auto Cut on all of them in parallel, and varies the zoom so a reused clip never exports as an identical copy. Your first 3 remixes are free on any plan. After that, Remix comes with Pro and Unlimited.</p>
+              <h3>Film a few openings. Try different edits.</h3>
+              <p>Record a few hooks, middles and calls to action. Remix combines them into separate drafts and runs Auto Cut on each one. Try the slider to choose how many to make.</p>
             </div>
             <div class="mixer" id="mixer">
               <div class="mixer-math">
@@ -1512,9 +1535,13 @@
                     <button type="button" data-part="c" data-step="1" aria-label="One more CTA">+</button>
                   </div>
                 </div>
-                <p class="mixer-total" aria-live="polite"><span class="mixer-op" aria-hidden="true">=</span> <span id="mix-total">12 drafts</span></p>
+                <p class="mixer-total" aria-live="polite"><span class="mixer-op" aria-hidden="true">=</span> <span id="mix-total">12 possible</span></p>
               </div>
-              <ol class="mixer-grid" id="mix-grid" aria-label="The drafts this remix makes">
+              <div class="mix-choice" hidden>
+                <label for="mix-count">Drafts to make <output for="mix-count" id="mix-selected">12 of 12</output></label>
+                <input type="range" min="1" max="12" value="12" id="mix-count">
+              </div>
+              <ol class="mixer-grid" id="mix-grid" aria-label="Example combinations for the selected count">
                 <li class="mix"><span class="h">H1</span><span class="m">M1</span><span class="c">C1</span></li>
                 <li class="mix"><span class="h">H1</span><span class="m">M1</span><span class="c">C2</span></li>
                 <li class="mix"><span class="h">H1</span><span class="m">M2</span><span class="c">C1</span></li>
@@ -1528,11 +1555,11 @@
                 <li class="mix"><span class="h">H3</span><span class="m">M2</span><span class="c">C1</span></li>
                 <li class="mix"><span class="h">H3</span><span class="m">M2</span><span class="c">C2</span></li>
               </ol>
-              <p class="mixer-note">Change the counts. Every draft plays a hook, a middle, then a CTA, and each one uses an Auto Cut.</p>
+              <p class="mixer-note">Free and Starter share 3 free Remix sessions. On Pro, each draft uses one Auto Cut. Unlimited has no cut limit. <a class="tutorial-link" href="tutorials/#remix-count">Watch the demo</a></p>
             </div>
             <ul class="checks">
               <li><svg class="tick" aria-hidden="true"><use href="#tick"/></svg>Stop and start within any section</li>
-              <li><svg class="tick" aria-hidden="true"><use href="#tick"/></svg>Keeps cutting if you leave the app</li>
+              <li><svg class="tick" aria-hidden="true"><use href="#tick"/></svg>Track progress in Drafts</li>
               <li><svg class="tick" aria-hidden="true"><use href="#tick"/></svg>Edit any draft afterward</li>
             </ul>
           </article>
@@ -1540,7 +1567,7 @@
           <article class="card tile tile-batch">
             <div class="tile-copy">
               <h3>Cut and export a whole batch</h3>
-              <p>Select drafts, then Auto Cut, save to Photos, or send to Drive in one go. It runs in the background.</p>
+              <p>On Pro and Unlimited, select several drafts to Auto Cut, save to Photos or upload to Google Drive together.</p>
             </div>
             <figure class="tile-shot">
               <img src="assets/screens/03-bulk-remix.webp" width="529" height="1120" alt="Drafts screen with two videos selected for bulk Auto Cut and Google Drive export" loading="lazy" decoding="async">
@@ -1566,7 +1593,7 @@
           <article class="card tile tile-titles">
             <div class="tile-copy">
               <h3>Drafts name themselves</h3>
-              <p>Apple Intelligence titles each video from what you said in it.</p>
+              <p>Cutroom suggests titles from your speech. On supported phones, it can use Apple Intelligence.</p>
             </div>
             <div class="mini" aria-hidden="true">
               <div class="mini-row"><span>Magnetic phone stand</span><span class="mono">0:16</span></div>
@@ -1617,7 +1644,7 @@
           <div class="section-head">
             <span class="label">Pricing</span>
             <h2>Start free. No watermark on any plan.</h2>
-            <p>Your first 3 Auto Cuts and 3 remixes are free. Yearly plans start with a 3-day free trial that covers up to 15 Auto Cuts.</p>
+            <p>Try 3 Auto Cuts and 3 Remix sessions free. Eligible yearly plans include 3 days of full access.</p>
           </div>
 
           <div class="billing-switch" role="group" aria-label="Billing interval">
@@ -1639,8 +1666,9 @@
               <ul>
                 <li><svg class="tick" aria-hidden="true"><use href="#tick"/></svg><span>3 Auto Cuts in total</span></li>
                 <li><svg class="tick" aria-hidden="true"><use href="#tick"/></svg><span>1080p export, no watermark</span></li>
-                <li><svg class="tick" aria-hidden="true"><use href="#tick"/></svg><span>Source clips up to 10 minutes</span></li>
+                <li><svg class="tick" aria-hidden="true"><use href="#tick"/></svg><span>Videos up to 10 minutes</span></li>
                 <li><svg class="tick" aria-hidden="true"><use href="#tick"/></svg><span>3 free remixes of any size</span></li>
+                <li><svg class="tick" aria-hidden="true"><use href="#tick"/></svg><span>Google Drive export</span></li>
               </ul>
             </div>
             <a class="btn btn-ghost" href="https://apps.apple.com/us/app/cutroom-auto-cut-editor/id6815785836" target="_blank" rel="noopener">Get Cutroom</a>
@@ -1650,52 +1678,57 @@
             <div>
               <h3 class="tier-name">Starter</h3>
               <div class="tier-price"><strong data-yearly="$59.99" data-monthly="$9.99">$59.99</strong><span data-yearly="/yr" data-monthly="/mo">/yr</span></div>
-              <div class="tier-sub" data-yearly="$5.00/mo, 3-day free trial" data-monthly="Billed monthly, no trial">$5.00/mo, 3-day free trial</div>
+              <div class="tier-sub" data-yearly="$5.00/mo, billed yearly" data-monthly="Billed monthly, no trial">$5.00/mo, billed yearly</div>
               <ul>
                 <li><svg class="tick" aria-hidden="true"><use href="#tick"/></svg><span>60 Auto Cuts a month</span></li>
                 <li><svg class="tick" aria-hidden="true"><use href="#tick"/></svg><span>1080p export, no watermark</span></li>
-                <li><svg class="tick" aria-hidden="true"><use href="#tick"/></svg><span>Source clips up to 15 minutes</span></li>
+                <li><svg class="tick" aria-hidden="true"><use href="#tick"/></svg><span>Videos up to 15 minutes</span></li>
                 <li><svg class="tick" aria-hidden="true"><use href="#tick"/></svg><span>Google Drive export</span></li>
               </ul>
             </div>
-            <a class="btn btn-ghost" href="https://apps.apple.com/us/app/cutroom-auto-cut-editor/id6815785836" target="_blank" rel="noopener" data-yearly="Start 3-day free trial" data-monthly="Get Starter">Start 3-day free trial</a>
+            <a class="btn btn-ghost" href="https://apps.apple.com/us/app/cutroom-auto-cut-editor/id6815785836" target="_blank" rel="noopener" data-yearly="Get Starter yearly" data-monthly="Get Starter monthly">Get Starter yearly</a>
           </div>
 
           <div class="card tier popular">
             <div>
               <h3 class="tier-name">Pro <span class="popular-note">Most popular</span></h3>
               <div class="tier-price"><strong data-yearly="$119.99" data-monthly="$19.99">$119.99</strong><span data-yearly="/yr" data-monthly="/mo">/yr</span></div>
-              <div class="tier-sub" data-yearly="$10.00/mo, 3-day free trial" data-monthly="Billed monthly, no trial">$10.00/mo, 3-day free trial</div>
+              <div class="tier-sub" data-yearly="$10.00/mo, billed yearly" data-monthly="Billed monthly, no trial">$10.00/mo, billed yearly</div>
               <ul>
                 <li><svg class="tick" aria-hidden="true"><use href="#tick"/></svg><span>200 Auto Cuts a month</span></li>
                 <li><svg class="tick" aria-hidden="true"><use href="#tick"/></svg><span>4K export, no watermark</span></li>
-                <li><svg class="tick" aria-hidden="true"><use href="#tick"/></svg><span>Remix, a draft of every combination</span></li>
+                <li><svg class="tick" aria-hidden="true"><use href="#tick"/></svg><span>Remix, choose how many drafts to make</span></li>
                 <li><svg class="tick" aria-hidden="true"><use href="#tick"/></svg><span>Batch Auto Cut and bulk export</span></li>
-                <li><svg class="tick" aria-hidden="true"><use href="#tick"/></svg><span>Source clips up to 30 minutes</span></li>
+                <li><svg class="tick" aria-hidden="true"><use href="#tick"/></svg><span>Videos up to 30 minutes</span></li>
+                <li><svg class="tick" aria-hidden="true"><use href="#tick"/></svg><span>Google Drive export</span></li>
               </ul>
             </div>
-            <a class="btn btn-primary" href="https://apps.apple.com/us/app/cutroom-auto-cut-editor/id6815785836" target="_blank" rel="noopener" data-yearly="Start 3-day free trial" data-monthly="Get Pro">Start 3-day free trial</a>
+            <a class="btn btn-primary" href="https://apps.apple.com/us/app/cutroom-auto-cut-editor/id6815785836" target="_blank" rel="noopener" data-yearly="Get Pro yearly" data-monthly="Get Pro monthly">Get Pro yearly</a>
           </div>
 
           <div class="card tier">
             <div>
               <h3 class="tier-name">Unlimited</h3>
               <div class="tier-price"><strong data-yearly="$179.99" data-monthly="$29.99">$179.99</strong><span data-yearly="/yr" data-monthly="/mo">/yr</span></div>
-              <div class="tier-sub" data-yearly="$15.00/mo, 3-day free trial" data-monthly="Billed monthly, no trial">$15.00/mo, 3-day free trial</div>
+              <div class="tier-sub" data-yearly="$15.00/mo, billed yearly" data-monthly="Billed monthly, no trial">$15.00/mo, billed yearly</div>
               <ul>
                 <li><svg class="tick" aria-hidden="true"><use href="#tick"/></svg><span>Unlimited Auto Cuts</span></li>
                 <li><svg class="tick" aria-hidden="true"><use href="#tick"/></svg><span>4K export, no watermark</span></li>
-                <li><svg class="tick" aria-hidden="true"><use href="#tick"/></svg><span>Remix, a draft of every combination</span></li>
+                <li><svg class="tick" aria-hidden="true"><use href="#tick"/></svg><span>Remix, choose how many drafts to make</span></li>
                 <li><svg class="tick" aria-hidden="true"><use href="#tick"/></svg><span>Batch Auto Cut and bulk export</span></li>
-                <li><svg class="tick" aria-hidden="true"><use href="#tick"/></svg><span>Source clips up to 60 minutes</span></li>
+                <li><svg class="tick" aria-hidden="true"><use href="#tick"/></svg><span>Videos up to 60 minutes</span></li>
+                <li><svg class="tick" aria-hidden="true"><use href="#tick"/></svg><span>Google Drive export</span></li>
               </ul>
             </div>
-            <a class="btn btn-ghost" href="https://apps.apple.com/us/app/cutroom-auto-cut-editor/id6815785836" target="_blank" rel="noopener" data-yearly="Start 3-day free trial" data-monthly="Get Unlimited">Start 3-day free trial</a>
+            <a class="btn btn-ghost" href="https://apps.apple.com/us/app/cutroom-auto-cut-editor/id6815785836" target="_blank" rel="noopener" data-yearly="Get Unlimited yearly" data-monthly="Get Unlimited monthly">Get Unlimited yearly</a>
           </div>
         </div>
 
         <p class="pricing-foot">
-          Subscriptions are billed through your Apple Account and renew automatically unless cancelled at least 24 hours before the end of the period. A yearly free trial covers up to 15 Auto Cuts over 3 days. Full plan limits and Remix start once paid billing begins.
+          Paid Starter and Pro subscribers can <a class="tutorial-link" href="tutorials/#extra-cuts">add 25 Auto Cuts for $2.99</a>. It's a one-time purchase. Extra cuts never expire.
+        </p>
+        <p class="pricing-foot">
+          Prices shown in US dollars. Check Apple's confirmation screen for your local price and trial eligibility. Apple bills your account and renews subscriptions automatically unless you cancel at least 24 hours before the period ends.
         </p>
       </div>
     </section>
@@ -1719,7 +1752,7 @@
           </details>
           <details>
             <summary>What counts as an Auto Cut?</summary>
-            <p>Running Auto Cut on one video uses one. On Pro, a remix uses one for every draft it makes, so 3 hooks, 2 middles, and 2 CTAs use 12. Your 3 free remixes use none.</p>
+            <p>Auto Cut uses one cut per video. On Pro, if Remix offers 12 combinations and you choose 4, you use 4 Auto Cuts. On Free and Starter, your 3 shared Remix sessions use no Auto Cuts, regardless of how many drafts you make.</p>
           </details>
           <details>
             <summary>Can I undo a cut I don&rsquo;t like?</summary>
@@ -1727,7 +1760,7 @@
           </details>
           <details>
             <summary>How does the free trial work?</summary>
-            <p>Yearly plans start with 3 days free, covering up to 15 Auto Cuts. Remix in the trial uses your 3 free remixes, and opens in full on Pro and Unlimited when billing starts. Monthly plans have no trial. Apple handles billing, and you can cancel in your Apple Account settings up to 24 hours before the trial ends.</p>
+            <p>Eligible yearly subscribers get 3 days free with full plan access, including Remix on Pro and Unlimited. Trial cuts don't count against your first paid month. Monthly plans have no trial. You can <a class="tutorial-link" href="tutorials/#plans">manage your subscription</a> in Settings.</p>
           </details>
           <details>
             <summary>Which iPhones does it run on?</summary>
@@ -1758,6 +1791,7 @@
       <div class="footer-links">
         <a href="https://apps.apple.com/us/app/cutroom-auto-cut-editor/id6815785836" target="_blank" rel="noopener">App Store</a>
         <a href="privacy/">Privacy Policy</a>
+        <a href="tutorials/">Tutorials</a>
         <a href="support/">Support</a>
         <a href="feedback/">Feedback</a>
         <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/" target="_blank" rel="noopener">Terms of Use</a>
@@ -1849,18 +1883,34 @@
       const mixTotal = document.getElementById('mix-total');
       const mixBtns = document.querySelectorAll('.stepper button');
 
+      const mixCount = document.getElementById('mix-count');
+      const mixSelected = document.getElementById('mix-selected');
+      mixCount.parentElement.hidden = false;
+      let requested = 15;
+      mixCount.addEventListener('input', () => {
+        requested = mixCount.valueAsNumber;
+        drawMix();
+      });
       function drawMix() {
+        const total = mix.h * mix.m * mix.c;
+        const selected = Math.min(requested, total);
+        mixCount.max = total;
+        mixCount.value = selected;
+        mixCount.disabled = total === 1;
+        mixSelected.textContent = selected + ' of ' + total;
+        mixCount.setAttribute('aria-valuetext', mixSelected.textContent + ' drafts');
         let strips = '';
+        let remaining = selected;
         for (let h = 1; h <= mix.h; h++) {
           for (let m = 1; m <= mix.m; m++) {
-            for (let c = 1; c <= mix.c; c++) {
+            for (let c = 1; c <= mix.c && remaining > 0; c++) {
+              remaining--;
               strips += '<li class="mix"><span class="h">H' + h + '</span><span class="m">M' + m + '</span><span class="c">C' + c + '</span></li>';
             }
           }
         }
         mixGrid.innerHTML = strips;
-        const total = mix.h * mix.m * mix.c;
-        mixTotal.textContent = total + (total === 1 ? ' draft' : ' drafts');
+        mixTotal.textContent = total + ' possible';
         Object.keys(mix).forEach((key) => { document.getElementById('mix-' + key).textContent = mix[key]; });
         mixBtns.forEach((btn) => {
           const next = mix[btn.dataset.part] + Number(btn.dataset.step);
