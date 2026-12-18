@@ -13,8 +13,8 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600&family=Geist+Mono:wght@400;500&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="../assets/pages.css">
-  <link rel="stylesheet" href="../assets/tutorials.css">
-  <script defer src="../assets/tutorials.js"></script>
+  <link rel="stylesheet" href="../assets/tutorials.css?v=2">
+  <script defer src="../assets/tutorials.js?v=2"></script>
   <link rel="canonical" href="https://cutroomstudios.com/tutorials/">
   <meta property="og:url" content="https://cutroomstudios.com/tutorials/">
   <meta property="og:image" content="https://cutroomstudios.com/assets/photos/cutting-table.jpg">
@@ -33,526 +33,386 @@
     </div>
   </header>
   <main>
-    <div class="intro">
-      <div>
-        <h1>Cutroom tutorials</h1>
-        <p class="lede">Watch a short demo or follow the steps in Cutroom 1.2.1 on iPhone.</p>
-        <a class="contact" href="#first-video">Make your first video &nbsp; &rarr;</a>
-      </div>
-      <div class="screens" aria-hidden="true">
-        <img src="../assets/screens/step1-retouch.webp" alt="">
-        <img src="../assets/screens/step2-autocut.webp" alt="">
-        <img src="../assets/screens/step3-export.webp" alt="">
-      </div>
-    </div>
-    <div class="library">
-      <div class="browse">
-        <div id="search" hidden>
-          <input type="search" aria-label="Search tutorials" placeholder="Search tutorials" autocomplete="off">
+    <div id="guides" tabindex="-1">
+      <h1>Cutroom tutorials</h1>
+      <nav class="start" aria-label="Start here"><a class="card first-video" href="#first-video">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="5" width="14" height="14" rx="4"/><path d="m16 10 5-3v10l-5-3"/></svg>
+          <span><strong>Make your first video</strong><small>Record, trim and save a take.</small></span>
+        </a><a class="card remix" href="#remix">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6h2c5 0 8 12 13 12h3m-3-3 3 3-3 3M3 18h2c2 0 3-1 4-3m6-6c1-2 2-3 4-3h2m-3-3 3 3-3 3"/></svg>
+          <span><strong>Make your first Remix</strong><small>Try two different openings.</small></span>
+        </a><a class="card auto-cut" href="#auto-cut">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m3 19 10-10 3 3L6 22zM10 12l3 3M6 3v5M3.5 5.5h5M18 2v5M15.5 4.5h5M19 15v5M16.5 17.5h5"/></svg>
+          <span><strong>Auto Cut your video</strong><small>Trim pauses and filler words.</small></span>
+        </a><a class="card photos" href="#photos">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 15V2m-5 5 5-5 5 5M5 10H3v9a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2v-9h-2"/></svg>
+          <span><strong>Export your video</strong><small>Save a finished video to Photos.</small></span>
+        </a></nav>
+      <details id="more">
+        <summary>More guides</summary>
+        <div class="search" hidden>
+          <input type="search" aria-label="Search more guides" placeholder="Search guides, e.g. captions or Google Drive">
           <span role="status"></span>
         </div>
-        <nav aria-label="Tutorial topics"><a href="#topic-record-import">Record &amp; import</a><a href="#topic-auto-cut-editing">Auto Cut &amp; editing</a><a href="#topic-remix">Remix</a><a href="#topic-drafts-batches">Drafts &amp; batches</a><a href="#topic-export-share">Export &amp; share</a><a href="#topic-plans-help">Plans &amp; help</a></nav>
-      </div>
-      <div class="lessons">
-        <p class="demo-note">Recorded in the iPhone simulator with sample footage, folders and purchases. Your iPhone may show different prices or prompts.</p>
-        <section id="topic-record-import"><h2>Record &amp; import</h2>
-<details id="first-video"><summary>Make your first video</summary>
-<div class="walkthrough">
-  <figure>
-    <video controls playsinline preload="none" width="720" height="1280" aria-label="Make your first video" poster="../assets/tutorials/first-video.webp">
-      <source src="../assets/tutorials/first-video.mp4" type="video/mp4">
-      <track kind="captions" srclang="en" label="English" src="../assets/tutorials/first-video.vtt">
-      <a href="../assets/tutorials/first-video.mp4">Watch the video</a>
-    </video>
-    <figcaption>Silent demo · <a href="../assets/tutorials/first-video.mp4" download>Download MP4</a></figcaption>
-  </figure>
-<ol>
-<li>Open <strong>Camera</strong>. Allow camera and microphone access, then tap the red button to start recording. Tap again to stop.</li>
-<li>Record another take if you like. Tap the checkmark to watch your takes together.</li>
-<li>Tap <strong>Auto Cut</strong> to shorten the video, or <strong>Save to Drafts</strong> to edit later. Allow time for the speech download the first time you cut.</li>
-<li>Play the result. When it sounds right, tap <strong>Export</strong> and <strong>Save to Photos</strong>. Look in the Cutroom album in Photos.</li>
-</ol></div>
-<a class="permalink" href="#first-video" aria-label="Link to Make your first video">Link to this guide</a></details>
-<details id="camera"><summary>Film hands-free, zoom or flip the camera</summary>
-<div class="walkthrough">
-  <figure>
-    <video controls playsinline preload="none" width="720" height="1280" aria-label="Film hands-free, zoom or flip the camera" poster="../assets/tutorials/camera.webp">
-      <source src="../assets/tutorials/camera.mp4" type="video/mp4">
-      <track kind="captions" srclang="en" label="English" src="../assets/tutorials/camera.vtt">
-      <a href="../assets/tutorials/camera.mp4">Watch the video</a>
-    </video>
-    <figcaption>Silent demo · <a href="../assets/tutorials/camera.mp4" download>Download MP4</a></figcaption>
-  </figure>
-<ol>
-<li>In <strong>Camera</strong>, tap <strong>Flip</strong> to switch cameras before you record. Pinch the preview to zoom in or out.</li>
-<li>Tap <strong>Timer</strong> until you see the countdown you want. Tap record and get into position.</li>
-<li>Stop recording and tap the checkmark to review. To redo the last take, go back to the camera, delete the last take and record again. Tap <strong>Undo</strong> if you deleted it by mistake.</li>
-</ol></div>
-<p>Filming a product label? Turn off <strong>Settings &gt; Mirror front camera</strong> before you record so the writing reads correctly.</p>
-<a class="permalink" href="#camera" aria-label="Link to Film hands-free, zoom or flip the camera">Link to this guide</a></details>
-<details id="retouch"><summary>Adjust skin smoothing and teeth whitening</summary>
-<div class="walkthrough">
-  <figure>
-    <video controls playsinline preload="none" width="720" height="1280" aria-label="Adjust skin smoothing and teeth whitening" poster="../assets/tutorials/retouch.webp">
-      <source src="../assets/tutorials/retouch.mp4" type="video/mp4">
-      <track kind="captions" srclang="en" label="English" src="../assets/tutorials/retouch.vtt">
-      <a href="../assets/tutorials/retouch.mp4">Watch the video</a>
-    </video>
-    <figcaption>Silent demo · <a href="../assets/tutorials/retouch.mp4" download>Download MP4</a></figcaption>
-  </figure>
-<ol>
-<li>Tap <strong>Retouch</strong> in Camera or open a draft and tap <strong>Retouch</strong> in the editor.</li>
-<li>Choose <strong>Smooth</strong> or <strong>Teeth</strong> and move the slider. Try a low setting first.</li>
-<li>In the editor, hold the comparison control to see the original. Tap <strong>Reset</strong> to clear the effect or <strong>Done</strong> to finish.</li>
-</ol></div>
-<a class="permalink" href="#retouch" aria-label="Link to Adjust skin smoothing and teeth whitening">Link to this guide</a></details>
-<details id="import"><summary>Import separate videos or combine clips</summary>
-<div class="walkthrough">
-  <figure>
-    <video controls playsinline preload="none" width="720" height="1280" aria-label="Import separate videos or combine clips" poster="../assets/tutorials/import.webp">
-      <source src="../assets/tutorials/import.mp4" type="video/mp4">
-      <track kind="captions" srclang="en" label="English" src="../assets/tutorials/import.vtt">
-      <a href="../assets/tutorials/import.mp4">Watch the video</a>
-    </video>
-    <figcaption>Silent demo · <a href="../assets/tutorials/import.mp4" download>Download MP4</a></figcaption>
-  </figure>
-<ol>
-<li>Open <strong>Drafts</strong> and tap <strong>Import</strong>.</li>
-<li>Choose <strong>Each clip its own video</strong> for separate posts. Choose <strong>Merge clips into one video</strong> for one timeline.</li>
-<li>Select videos in Photos in the order you want them to play. Confirm your selection and open the new draft or drafts.</li>
-</ol></div>
-<p>To start a cut automatically, turn on <strong>Settings &gt; Cut on import</strong> before importing. Each draft that starts cutting uses an Auto Cut. Leave it off to review the footage first.</p>
-<a class="permalink" href="#import" aria-label="Link to Import separate videos or combine clips">Link to this guide</a></details>
-<details id="upload"><summary>Mix saved footage with a new recording</summary>
-<div class="walkthrough">
-  <figure>
-    <video controls playsinline preload="none" width="720" height="1280" aria-label="Mix saved footage with a new recording" poster="../assets/tutorials/upload.webp">
-      <source src="../assets/tutorials/upload.mp4" type="video/mp4">
-      <track kind="captions" srclang="en" label="English" src="../assets/tutorials/upload.vtt">
-      <a href="../assets/tutorials/upload.mp4">Watch the video</a>
-    </video>
-    <figcaption>Silent demo · <a href="../assets/tutorials/upload.mp4" download>Download MP4</a></figcaption>
-  </figure>
-<ol>
-<li>Before filming in <strong>Camera</strong>, tap <strong>Upload</strong>. Choose the clips you want from Photos and wait for them to appear as takes.</li>
-<li>Record the next part on your iPhone. Tap the checkmark to play the imported clips and new recording together.</li>
-<li>Choose <strong>Save to Drafts</strong> or <strong>Auto Cut</strong>. To move the new recording to the beginning, <a href="#arrange">reorder the clips</a> in the editor.</li>
-</ol></div>
-<p>This also works in Remix. Tap <strong>Upload</strong> on an empty hook, middle or CTA to use a video you already filmed.</p>
-<a class="permalink" href="#upload" aria-label="Link to Mix saved footage with a new recording">Link to this guide</a></details>
-<details id="share-in"><summary>Send footage from Photos to Cutroom</summary>
-<div class="walkthrough">
-  <figure>
-    <video controls playsinline preload="none" width="720" height="1280" aria-label="Send footage from Photos to Cutroom" poster="../assets/tutorials/share-in.webp">
-      <source src="../assets/tutorials/share-in.mp4" type="video/mp4">
-      <track kind="captions" srclang="en" label="English" src="../assets/tutorials/share-in.vtt">
-      <a href="../assets/tutorials/share-in.mp4">Watch the video</a>
-    </video>
-    <figcaption>Silent demo · <a href="../assets/tutorials/share-in.mp4" download>Download MP4</a></figcaption>
-  </figure>
-<ol>
-<li>In Photos, select one video or several clips for a single video.</li>
-<li>Tap <strong>Share</strong>, choose <strong>Cutroom</strong> and wait for the confirmation. Check <strong>More</strong> if you don't see Cutroom.</li>
-<li>Open Cutroom and look in <strong>Drafts</strong>. Sharing this way automatically starts Auto Cut if you have an included cut available, even with <strong>Cut on import</strong> off. If you're out of included cuts, open the draft to review your options.</li>
-</ol></div>
-<p>To review the footage before spending a cut or make a separate draft per clip, turn off <strong>Cut on import</strong> and <a href="#import">import from Drafts</a> instead.</p>
-<a class="permalink" href="#share-in" aria-label="Link to Send footage from Photos to Cutroom">Link to this guide</a></details>
-</section>
-<section id="topic-auto-cut-editing"><h2>Auto Cut &amp; editing</h2>
-<details id="auto-cut"><summary>Cut pauses and filler words</summary>
-<div class="walkthrough">
-  <figure>
-    <video controls playsinline preload="none" width="720" height="1280" aria-label="Cut pauses and filler words" poster="../assets/tutorials/auto-cut.webp">
-      <source src="../assets/tutorials/auto-cut.mp4" type="video/mp4">
-      <track kind="captions" srclang="en" label="English" src="../assets/tutorials/auto-cut.vtt">
-      <a href="../assets/tutorials/auto-cut.mp4">Watch the video</a>
-    </video>
-    <figcaption>Silent demo · <a href="../assets/tutorials/auto-cut.mp4" download>Download MP4</a></figcaption>
-  </figure>
-<ol>
-<li>Open a talking video in <strong>Drafts</strong> and tap <strong>Auto Cut</strong>. On your first cut, connect to the internet and follow the one-time speech setup.</li>
-<li>Let Cutroom analyze the English speech on your iPhone. Look for the shorter running time when the cut finishes.</li>
-<li>Press play and listen at each join. Use <strong>Undo</strong> if the edit removed too much, or <a href="#restore-a-word">bring back part of a word</a>.</li>
-</ol></div>
-<p>If you see <strong>No voice found</strong>, check that you can hear speech in the original. You can still <a href="#split">edit manually</a>.</p>
-<a class="permalink" href="#auto-cut" aria-label="Link to Cut pauses and filler words">Link to this guide</a></details>
-<details id="restore-a-word"><summary>Restore a clipped word or undo an edit</summary>
-<div class="walkthrough">
-  <figure>
-    <video controls playsinline preload="none" width="720" height="1280" aria-label="Restore a clipped word or undo an edit" poster="../assets/tutorials/restore-a-word.webp">
-      <source src="../assets/tutorials/restore-a-word.mp4" type="video/mp4">
-      <track kind="captions" srclang="en" label="English" src="../assets/tutorials/restore-a-word.vtt">
-      <a href="../assets/tutorials/restore-a-word.mp4">Watch the video</a>
-    </video>
-    <figcaption>Silent demo · <a href="../assets/tutorials/restore-a-word.mp4" download>Download MP4</a></figcaption>
-  </figure>
-<ol>
-<li>Pause near the missing word. Pinch out on the timeline to see more detail and tap the piece next to the gap.</li>
-<li>Drag its edge outward. The dimmed frames show what was cut. Release when you've brought back enough sound.</li>
-<li>Play from just before the join. Use <strong>Undo</strong> or <strong>Redo</strong> to compare.</li>
-</ol></div>
-<p>To bring back the whole recording, open <strong>Cuts</strong> and choose <strong>Back to the original</strong>. Duplicate the draft first if you want to keep both versions.</p>
-<a class="permalink" href="#restore-a-word" aria-label="Link to Restore a clipped word or undo an edit">Link to this guide</a></details>
-<details id="split"><summary>Trim, split or delete part of a clip</summary>
-<div class="walkthrough">
-  <figure>
-    <video controls playsinline preload="none" width="720" height="1280" aria-label="Trim, split or delete part of a clip" poster="../assets/tutorials/split.webp">
-      <source src="../assets/tutorials/split.mp4" type="video/mp4">
-      <track kind="captions" srclang="en" label="English" src="../assets/tutorials/split.vtt">
-      <a href="../assets/tutorials/split.mp4">Watch the video</a>
-    </video>
-    <figcaption>Silent demo · <a href="../assets/tutorials/split.mp4" download>Download MP4</a></figcaption>
-  </figure>
-<ol>
-<li>Tap a clip and drag an edge inward to shorten the beginning or end.</li>
-<li>To remove a mistake in the middle, slide the timeline until the playhead is at the start of the mistake. Tap <strong>Split</strong>.</li>
-<li>Move to the end of the mistake and tap <strong>Split</strong> again. Tap the piece between the two splits, then <strong>Delete</strong>.</li>
-<li>Play across the join. Tap <strong>Undo</strong> if you need another try.</li>
-</ol></div>
-<a class="permalink" href="#split" aria-label="Link to Trim, split or delete part of a clip">Link to this guide</a></details>
-<details id="arrange"><summary>Move clips and add another take</summary>
-<div class="walkthrough">
-  <figure>
-    <video controls playsinline preload="none" width="720" height="1280" aria-label="Move clips and add another take" poster="../assets/tutorials/arrange.webp">
-      <source src="../assets/tutorials/arrange.mp4" type="video/mp4">
-      <track kind="captions" srclang="en" label="English" src="../assets/tutorials/arrange.vtt">
-      <a href="../assets/tutorials/arrange.mp4">Watch the video</a>
-    </video>
-    <figcaption>Silent demo · <a href="../assets/tutorials/arrange.mp4" download>Download MP4</a></figcaption>
-  </figure>
-<ol>
-<li>Press and hold a piece of the timeline until the strip shrinks. Drag the piece to its new position and release.</li>
-<li>To add footage, tap <strong>+</strong> at the end of the strip. Choose <strong>Film another take</strong> or <strong>Choose from Photos</strong>.</li>
-<li>Move the new clip into place and play the transition. Tap <strong>Undo</strong> to reverse a move.</li>
-</ol></div>
-<a class="permalink" href="#arrange" aria-label="Link to Move clips and add another take">Link to this guide</a></details>
-<details id="captions"><summary>Add captions to your video</summary>
-<div class="walkthrough">
-  <figure>
-    <video controls playsinline preload="none" width="720" height="1280" aria-label="Add captions to your video" poster="../assets/tutorials/captions.webp">
-      <source src="../assets/tutorials/captions.mp4" type="video/mp4">
-      <track kind="captions" srclang="en" label="English" src="../assets/tutorials/captions.vtt">
-      <a href="../assets/tutorials/captions.mp4">Watch the video</a>
-    </video>
-    <figcaption>Silent demo · <a href="../assets/tutorials/captions.mp4" download>Download MP4</a></figcaption>
-  </figure>
-<ol>
-<li>Run <strong>Auto Cut</strong> so Cutroom has words to display.</li>
-<li>Tap <strong>Captions</strong> and choose <strong>Bold</strong>, <strong>Clean</strong> or <strong>Karaoke</strong>. Play the preview to check the words and timing.</li>
-<li>Export to include the captions in the video. To make a second copy without captions, choose <strong>Off</strong> and export again.</li>
-</ol></div>
-<a class="permalink" href="#captions" aria-label="Link to Add captions to your video">Link to this guide</a></details>
-<details id="overlay"><summary>Put a text hook over the opening</summary>
-<div class="walkthrough">
-  <figure>
-    <video controls playsinline preload="none" width="720" height="1280" aria-label="Put a text hook over the opening" poster="../assets/tutorials/overlay.webp">
-      <source src="../assets/tutorials/overlay.mp4" type="video/mp4">
-      <track kind="captions" srclang="en" label="English" src="../assets/tutorials/overlay.vtt">
-      <a href="../assets/tutorials/overlay.mp4">Watch the video</a>
-    </video>
-    <figcaption>Silent demo · <a href="../assets/tutorials/overlay.mp4" download>Download MP4</a></figcaption>
-  </figure>
-<ol>
-<li>After Auto Cut, tap <strong>Overlay</strong>. Play from the beginning to see the suggested line.</li>
-<li>Tap <strong>Overlay</strong> again. Choose <strong>Try another</strong> for a different suggestion, or <strong>Edit text</strong> to write your own. Tap <strong>Save</strong>.</li>
-<li>Choose <strong>Remove</strong> to clear the line. To add one automatically on future cuts, turn on <strong>Hook text on every cut</strong> in Settings.</li>
-</ol></div>
-<a class="permalink" href="#overlay" aria-label="Link to Put a text hook over the opening">Link to this guide</a></details>
-</section>
-<section id="topic-remix"><h2>Remix</h2>
-<details id="remix"><summary>Film hooks, middles and calls to action</summary>
-<div class="walkthrough">
-  <figure>
-    <video controls playsinline preload="none" width="720" height="1280" aria-label="Film hooks, middles and calls to action" poster="../assets/tutorials/remix.webp">
-      <source src="../assets/tutorials/remix.mp4" type="video/mp4">
-      <track kind="captions" srclang="en" label="English" src="../assets/tutorials/remix.vtt">
-      <a href="../assets/tutorials/remix.mp4">Watch the video</a>
-    </video>
-    <figcaption>Silent demo · <a href="../assets/tutorials/remix.mp4" download>Download MP4</a></figcaption>
-  </figure>
-<ol>
-<li>Open <strong>Remix</strong>. Record your first hook, the opening line. Tap <strong>Next hook</strong> to film a different opening. Recording another clip without tapping Next hook adds it to the same version.</li>
-<li>Tap the arrow to move to the middle. Film the main point or demonstration. Use <strong>Next middle</strong> for an alternative.</li>
-<li>Move to the CTA, your call to action. Record an ending like "Save this for later." Tap the sparkles button to open <strong>Ready to remix</strong>.</li>
-<li>Check the combinations, choose a count and tap <strong>Make</strong>. Open the resulting videos in <strong>Drafts</strong> to review each one.</li>
-</ol></div>
-<p>Try two openings, one demonstration and two endings. That's four videos before you turn on extra variations.</p>
-<a class="permalink" href="#remix" aria-label="Link to Film hooks, middles and calls to action">Link to this guide</a></details>
-<details id="remix-count"><summary>Choose how many remixes to make</summary>
-<div class="walkthrough">
-  <figure>
-    <video controls playsinline preload="none" width="720" height="1280" aria-label="Choose how many remixes to make" poster="../assets/tutorials/remix-count.webp">
-      <source src="../assets/tutorials/remix-count.mp4" type="video/mp4">
-      <track kind="captions" srclang="en" label="English" src="../assets/tutorials/remix-count.vtt">
-      <a href="../assets/tutorials/remix-count.mp4">Watch the video</a>
-    </video>
-    <figcaption>Silent demo · <a href="../assets/tutorials/remix-count.mp4" download>Download MP4</a></figcaption>
-  </figure>
-<ol>
-<li>On <strong>Ready to remix</strong>, drag the slider or tap the number, enter an exact count and tap <strong>Set count</strong>.</li>
-<li>Check <strong>Selected variations</strong>. The starting count is 15, or fewer if you filmed fewer combinations. With just one combination, film another version to get more choices.</li>
-<li>Check the Auto Cut count before you tap <strong>Make</strong>. Reduce the count if you want to save cuts for later.</li>
-</ol></div>
-<p>Free and Starter share three free Remix sessions that use no Auto Cuts. Once you use all three, you need Pro or Unlimited to make more. On Pro, each variation uses one Auto Cut. Unlimited has no cut limit.</p>
-<a class="permalink" href="#remix-count" aria-label="Link to Choose how many remixes to make">Link to this guide</a></details>
-<details id="remix-variety"><summary>Shuffle clips or turn a middle into a hook</summary>
-<div class="walkthrough">
-  <figure>
-    <video controls playsinline preload="none" width="720" height="1280" aria-label="Shuffle clips or turn a middle into a hook" poster="../assets/tutorials/remix-variety.webp">
-      <source src="../assets/tutorials/remix-variety.mp4" type="video/mp4">
-      <track kind="captions" srclang="en" label="English" src="../assets/tutorials/remix-variety.vtt">
-      <a href="../assets/tutorials/remix-variety.mp4">Watch the video</a>
-    </video>
-    <figcaption>Silent demo · <a href="../assets/tutorials/remix-variety.mp4" download>Download MP4</a></figcaption>
-  </figure>
-<ol>
-<li>Film at least two clips in the same middle. Stop and start recording between clips, without tapping <strong>Next middle</strong>.</li>
-<li>In <strong>Ready to remix</strong>, look under <strong>Clip variety</strong>. Turn on <strong>Shuffle middle clips</strong> to try different orders or <strong>Middle clip as hook</strong> to start with a clip from the demonstration.</li>
-<li>Review the combinations. If your steps need to stay in order, leave shuffling off. Check your count again before tapping <strong>Make</strong>.</li>
-</ol></div>
-<a class="permalink" href="#remix-variety" aria-label="Link to Shuffle clips or turn a middle into a hook">Link to this guide</a></details>
-<details id="reuse"><summary>Replace a take or reuse a batch</summary>
-<div class="walkthrough">
-  <figure>
-    <video controls playsinline preload="none" width="720" height="1280" aria-label="Replace a take or reuse a batch" poster="../assets/tutorials/reuse.webp">
-      <source src="../assets/tutorials/reuse.mp4" type="video/mp4">
-      <track kind="captions" srclang="en" label="English" src="../assets/tutorials/reuse.vtt">
-      <a href="../assets/tutorials/reuse.mp4">Watch the video</a>
-    </video>
-    <figcaption>Silent demo · <a href="../assets/tutorials/reuse.mp4" download>Download MP4</a></figcaption>
-  </figure>
-<ol>
-<li>Before making drafts, tap a part under <strong>Filmed parts</strong> to preview its versions. Use <strong>Edit</strong> to change clips or <strong>Film new</strong> to add another version.</li>
-<li>After the batch, choose <strong>Reuse these takes</strong> to make another set from the same footage.</li>
-<li>Choose <strong>New remix</strong> for a fresh recording. In 1.2.1, check that the drafts you want are saved first. Starting over can remove unused takes.</li>
-</ol></div>
-<a class="permalink" href="#reuse" aria-label="Link to Replace a take or reuse a batch">Link to this guide</a></details>
-</section>
-<section id="topic-drafts-batches"><h2>Drafts &amp; batches</h2>
-<details id="drafts"><summary>Find, rename or duplicate a draft</summary>
-<div class="walkthrough">
-  <figure>
-    <video controls playsinline preload="none" width="720" height="1280" aria-label="Find, rename or duplicate a draft" poster="../assets/tutorials/drafts.webp">
-      <source src="../assets/tutorials/drafts.mp4" type="video/mp4">
-      <track kind="captions" srclang="en" label="English" src="../assets/tutorials/drafts.vtt">
-      <a href="../assets/tutorials/drafts.mp4">Watch the video</a>
-    </video>
-    <figcaption>Silent demo · <a href="../assets/tutorials/drafts.mp4" download>Download MP4</a></figcaption>
-  </figure>
-<ol>
-<li>Open <strong>Drafts</strong>. Search for part of a title or tap a status filter. Clear search and choose <strong>All</strong> to see everything again.</li>
-<li>Press and hold a draft. Tap <strong>Rename</strong>, enter a title and tap <strong>Save</strong>. You can replace a suggested title the same way.</li>
-<li>Choose <strong>Duplicate</strong> before trying a different edit. Open the copy to make your changes.</li>
-</ol></div>
-<p>On supported iPhones, enable Apple Intelligence in iPhone Settings for automatic title suggestions. Auto Cut works without it.</p>
-<a class="permalink" href="#drafts" aria-label="Link to Find, rename or duplicate a draft">Link to this guide</a></details>
-<details id="batch-cut"><summary>Auto Cut several drafts at once</summary>
-<div class="walkthrough">
-  <figure>
-    <video controls playsinline preload="none" width="720" height="1280" aria-label="Auto Cut several drafts at once" poster="../assets/tutorials/batch-cut.webp">
-      <source src="../assets/tutorials/batch-cut.mp4" type="video/mp4">
-      <track kind="captions" srclang="en" label="English" src="../assets/tutorials/batch-cut.vtt">
-      <a href="../assets/tutorials/batch-cut.mp4">Watch the video</a>
-    </video>
-    <figcaption>Silent demo · <a href="../assets/tutorials/batch-cut.mp4" download>Download MP4</a></figcaption>
-  </figure>
-<ol>
-<li>On Pro or Unlimited, open <strong>Drafts</strong> and tap <strong>Select</strong>. Pick the uncut videos you want or filter the list and tap <strong>Select All</strong>.</li>
-<li>Tap <strong>Auto Cut</strong>. Review how many cuts the batch needs. Reduce the selection if it exceeds your remaining allowance.</li>
-<li>Follow progress in <strong>Drafts</strong>. Open a finished video to check it before <a href="#batch-export">exporting the batch</a>.</li>
-</ol></div>
-<a class="permalink" href="#batch-cut" aria-label="Link to Auto Cut several drafts at once">Link to this guide</a></details>
-<details id="storage"><summary>Delete drafts and free up space</summary>
-<div class="walkthrough">
-  <figure>
-    <video controls playsinline preload="none" width="720" height="1280" aria-label="Delete drafts and free up space" poster="../assets/tutorials/storage.webp">
-      <source src="../assets/tutorials/storage.mp4" type="video/mp4">
-      <track kind="captions" srclang="en" label="English" src="../assets/tutorials/storage.vtt">
-      <a href="../assets/tutorials/storage.mp4">Watch the video</a>
-    </video>
-    <figcaption>Silent demo · <a href="../assets/tutorials/storage.mp4" download>Download MP4</a></figcaption>
-  </figure>
-<ol>
-<li>Check that each finished video plays in Photos or Drive before deleting its draft. An exported video won't give you the editable timeline back.</li>
-<li>To clear temporary renders and keep the projects, go to <strong>Settings &gt; Storage &gt; Delete exported files</strong>. Cutroom can render them again.</li>
-<li>To remove projects, use <strong>Drafts &gt; Select</strong>, pick the drafts and tap <strong>Delete</strong>. Check the count before confirming. <strong>Delete exported drafts</strong> in Settings removes exported projects in bulk.</li>
-</ol></div>
-<p>If <strong>Copy videos from Photos</strong> is off, keep the originals in Photos. Deleting an original can break a draft that depends on it.</p>
-<a class="permalink" href="#storage" aria-label="Link to Delete drafts and free up space">Link to this guide</a></details>
-</section>
-<section id="topic-export-share"><h2>Export &amp; share</h2>
-<details id="photos"><summary>Save in 720p, 1080p or 4K</summary>
-<div class="walkthrough">
-  <figure>
-    <video controls playsinline preload="none" width="720" height="1280" aria-label="Save in 720p, 1080p or 4K" poster="../assets/tutorials/photos.webp">
-      <source src="../assets/tutorials/photos.mp4" type="video/mp4">
-      <track kind="captions" srclang="en" label="English" src="../assets/tutorials/photos.vtt">
-      <a href="../assets/tutorials/photos.mp4">Watch the video</a>
-    </video>
-    <figcaption>Silent demo · <a href="../assets/tutorials/photos.mp4" download>Download MP4</a></figcaption>
-  </figure>
-<ol>
-<li>Open the finished draft and tap <strong>Export</strong>. Select <strong>Quality</strong> and choose an available resolution. Set your usual quality under <strong>Settings &gt; Export</strong>.</li>
-<li>Tap <strong>Save to Photos</strong> and grant access if asked. Wait for the save confirmation.</li>
-<li>Open the Cutroom album in Photos and play the result. Check the sound and captions before posting.</li>
-</ol></div>
-<p>For 4K, use 4K footage and Pro or Unlimited. Choosing 4K for a lower resolution video gives you a 1080p export. Turn on <strong>Settings &gt; Keep a copy in Photos</strong> to save a local copy when you send a video to Drive.</p>
-<a class="permalink" href="#photos" aria-label="Link to Save in 720p, 1080p or 4K">Link to this guide</a></details>
-<details id="background"><summary>Prepare exports while you work</summary>
-<div class="walkthrough">
-  <figure>
-    <video controls playsinline preload="none" width="720" height="1280" aria-label="Prepare exports while you work" poster="../assets/tutorials/background.webp">
-      <source src="../assets/tutorials/background.mp4" type="video/mp4">
-      <track kind="captions" srclang="en" label="English" src="../assets/tutorials/background.vtt">
-      <a href="../assets/tutorials/background.mp4">Watch the video</a>
-    </video>
-    <figcaption>Silent demo · <a href="../assets/tutorials/background.mp4" download>Download MP4</a></figcaption>
-  </figure>
-<ol>
-<li>Choose your usual <strong>Quality</strong> under <strong>Settings &gt; Export</strong> before you cut.</li>
-<li>Run Auto Cut or make your remixes. When your iPhone has capacity, Cutroom prepares a video file in the background. You can keep filming.</li>
-<li>Open <strong>Export</strong> and keep the same quality to use the prepared file. Changing the edit or resolution may mean waiting for a new render.</li>
-</ol></div>
-<p>You still choose where to send the finished video. A prepared file stays in Cutroom until you save or share it.</p>
-<a class="permalink" href="#background" aria-label="Link to Prepare exports while you work">Link to this guide</a></details>
-<details id="share"><summary>Share to TikTok, Messages or AirDrop</summary>
-<div class="walkthrough">
-  <figure>
-    <video controls playsinline preload="none" width="720" height="1280" aria-label="Share to TikTok, Messages or AirDrop" poster="../assets/tutorials/share.webp">
-      <source src="../assets/tutorials/share.mp4" type="video/mp4">
-      <track kind="captions" srclang="en" label="English" src="../assets/tutorials/share.vtt">
-      <a href="../assets/tutorials/share.mp4">Watch the video</a>
-    </video>
-    <figcaption>Silent demo · <a href="../assets/tutorials/share.mp4" download>Download MP4</a></figcaption>
-  </figure>
-<ol>
-<li>Tap <strong>Export</strong> and choose <strong>Share</strong>. Pick the destination in the iPhone share sheet.</li>
-<li>If TikTok isn't listed, tap <strong>Save to Photos</strong> instead. Open TikTok and select the saved video from your library.</li>
-<li>Review the post in TikTok and choose whether to save a draft or publish it. Exporting in Cutroom does not post it for you.</li>
-</ol></div>
-<a class="permalink" href="#share" aria-label="Link to Share to TikTok, Messages or AirDrop">Link to this guide</a></details>
-<details id="google-drive"><summary>Save to Google Drive or change folders</summary>
-<div class="walkthrough">
-  <figure>
-    <video controls playsinline preload="none" width="720" height="1280" aria-label="Save to Google Drive or change folders" poster="../assets/tutorials/google-drive.webp">
-      <source src="../assets/tutorials/google-drive.mp4" type="video/mp4">
-      <track kind="captions" srclang="en" label="English" src="../assets/tutorials/google-drive.vtt">
-      <a href="../assets/tutorials/google-drive.mp4">Watch the video</a>
-    </video>
-    <figcaption>Silent demo · <a href="../assets/tutorials/google-drive.mp4" download>Download MP4</a></figcaption>
-  </figure>
-<ol>
-<li>Go to <strong>Settings &gt; Google Drive</strong> and tap <strong>Connect Google Drive</strong>. Sign in and check the account and folder shown. The default folder is <strong>Cutroom</strong>.</li>
-<li>For a different destination, tap <strong>Change folder</strong> or <strong>Choose folder</strong>. Open a folder Cutroom created, or tap the new folder button, name it and tap <strong>Create</strong>. Confirm with <strong>Save to</strong> and the folder name.</li>
-<li>Open a draft and tap <strong>Export &gt; Save to Google Drive</strong>. If you signed in from Export and only see a setup confirmation, tap <strong>Save to Google Drive</strong> again to upload.</li>
-<li>Wait for confirmation, then check the file in Drive. Cutroom remembers the destination. To switch accounts, use <strong>Disconnect Google Drive</strong> in Settings and reconnect.</li>
-</ol></div>
-<p>Only folders Cutroom creates appear in the picker. To use an existing folder you made elsewhere, move the finished file in Google Drive.</p>
-<a class="permalink" href="#google-drive" aria-label="Link to Save to Google Drive or change folders">Link to this guide</a></details>
-<details id="batch-export"><summary>Export several videos at once</summary>
-<div class="walkthrough">
-  <figure>
-    <video controls playsinline preload="none" width="720" height="1280" aria-label="Export several videos at once" poster="../assets/tutorials/batch-export.webp">
-      <source src="../assets/tutorials/batch-export.mp4" type="video/mp4">
-      <track kind="captions" srclang="en" label="English" src="../assets/tutorials/batch-export.vtt">
-      <a href="../assets/tutorials/batch-export.mp4">Watch the video</a>
-    </video>
-    <figcaption>Silent demo · <a href="../assets/tutorials/batch-export.mp4" download>Download MP4</a></figcaption>
-  </figure>
-<ol>
-<li>On Pro or Unlimited, open <strong>Drafts</strong>. Filter or search first, tap <strong>Select</strong>, then choose videos or tap <strong>Select All</strong> for the visible list.</li>
-<li>Check the selection count. Tap <strong>Photos</strong> or <strong>Drive</strong>. If Drive setup opens, finish it and tap <strong>Drive</strong> again to start the upload.</li>
-<li>Follow the progress card. Check the destination before deleting any drafts. If a video failed, <a href="#retry">retry just that video</a>.</li>
-</ol></div>
-<a class="permalink" href="#batch-export" aria-label="Link to Export several videos at once">Link to this guide</a></details>
-<details id="retry"><summary>Retry a failed upload or cut</summary>
-<div class="walkthrough">
-  <figure>
-    <video controls playsinline preload="none" width="720" height="1280" aria-label="Retry a failed upload or cut" poster="../assets/tutorials/retry.webp">
-      <source src="../assets/tutorials/retry.mp4" type="video/mp4">
-      <track kind="captions" srclang="en" label="English" src="../assets/tutorials/retry.vtt">
-      <a href="../assets/tutorials/retry.mp4">Watch the video</a>
-    </video>
-    <figcaption>Silent demo · <a href="../assets/tutorials/retry.mp4" download>Download MP4</a></figcaption>
-  </figure>
-<ol>
-<li>Check the error in <strong>Drafts</strong>. For a Drive upload, check your connection, the account and the destination folder in Settings.</li>
-<li>Check Drive for a completed copy before retrying. If the file is missing, open the draft and play the edit. If it sounds right, tap <strong>Export &gt; Save to Google Drive</strong> again.</li>
-<li>If Auto Cut itself failed, open the draft and tap <strong>Try again</strong>. For a problem that keeps happening, <a href="#feedback">send feedback</a> with the exact message.</li>
-</ol></div>
-<a class="permalink" href="#retry" aria-label="Link to Retry a failed upload or cut">Link to this guide</a></details>
-</section>
-<section id="topic-plans-help"><h2>Plans &amp; help</h2>
-<details id="plans"><summary>Check your allowance or change plans</summary>
-<div class="walkthrough">
-  <figure>
-    <video controls playsinline preload="none" width="720" height="1280" aria-label="Check your allowance or change plans" poster="../assets/tutorials/plans.webp">
-      <source src="../assets/tutorials/plans.mp4" type="video/mp4">
-      <track kind="captions" srclang="en" label="English" src="../assets/tutorials/plans.vtt">
-      <a href="../assets/tutorials/plans.mp4">Watch the video</a>
-    </video>
-    <figcaption>Silent demo · <a href="../assets/tutorials/plans.mp4" download>Download MP4</a></figcaption>
-  </figure>
-<ol>
-<li>Open <strong>Settings &gt; Plan</strong> to see your current plan and usage. You start with three free Auto Cuts. Starter includes 60 per month, Pro includes 200 and Unlimited has no monthly cut limit.</li>
-<li>Tap <strong>Upgrade</strong> if available, or <strong>Manage subscription</strong> for an existing plan. Compare monthly and yearly options. If Apple offers a yearly trial, it includes plan access from day one.</li>
-<li>Check the price and start date on Apple's confirmation screen before you confirm. Return to Settings to see the active plan. A future switch date means the current plan stays active until then.</li>
-</ol></div>
-<p>To cancel renewal, open <strong>Manage subscription</strong> or go to <strong>iPhone Settings &gt; your name &gt; Subscriptions &gt; Cutroom</strong> and follow Apple's prompts.</p>
-<a class="permalink" href="#plans" aria-label="Link to Check your allowance or change plans">Link to this guide</a></details>
-<details id="extra-cuts"><summary>Add 25 extra Auto Cuts</summary>
-<div class="walkthrough">
-  <figure>
-    <video controls playsinline preload="none" width="720" height="1280" aria-label="Add 25 extra Auto Cuts" poster="../assets/tutorials/extra-cuts.webp">
-      <source src="../assets/tutorials/extra-cuts.mp4" type="video/mp4">
-      <track kind="captions" srclang="en" label="English" src="../assets/tutorials/extra-cuts.vtt">
-      <a href="../assets/tutorials/extra-cuts.mp4">Watch the video</a>
-    </video>
-    <figcaption>Silent demo · <a href="../assets/tutorials/extra-cuts.mp4" download>Download MP4</a></figcaption>
-  </figure>
-<ol>
-<li>On paid Starter or Pro, go online and open <strong>Settings</strong>. Check how many extra cuts you already have.</li>
-<li>Tap <strong>Add 25 Auto Cuts</strong> and review the one-time price before confirming. You can also add a pack when a batch needs more cuts.</li>
-<li>Cutroom uses your included cuts first. When prompted, check the number of saved extras and choose <strong>Use</strong> to apply them. Using a saved cut doesn't buy another pack.</li>
-</ol></div>
-<p>Extras never expire or unlock Remix. They stay saved through plan changes and cancellation. You need an internet connection to use them. If a pack is missing, <a href="#restore">sync your balance</a> before buying anything else.</p>
-<a class="permalink" href="#extra-cuts" aria-label="Link to Add 25 extra Auto Cuts">Link to this guide</a></details>
-<details id="restore"><summary>Restore a plan or missing cuts</summary>
-<div class="walkthrough">
-  <figure>
-    <video controls playsinline preload="none" width="720" height="1280" aria-label="Restore a plan or missing cuts" poster="../assets/tutorials/restore.webp">
-      <source src="../assets/tutorials/restore.mp4" type="video/mp4">
-      <track kind="captions" srclang="en" label="English" src="../assets/tutorials/restore.vtt">
-      <a href="../assets/tutorials/restore.mp4">Watch the video</a>
-    </video>
-    <figcaption>Silent demo · <a href="../assets/tutorials/restore.mp4" download>Download MP4</a></figcaption>
-  </figure>
-<ol>
-<li>Connect to the internet and check that you're using the Apple Account you used to buy the plan or pack.</li>
-<li>Open <strong>Cutroom &gt; Settings &gt; Restore purchases</strong>. Wait for the result and check your plan and extra cuts again.</li>
-<li>If the purchase is still missing, check your Apple subscription status and <a href="../support/">contact support</a>. Don't buy the same plan or pack again to fix it.</li>
-</ol></div>
-<a class="permalink" href="#restore" aria-label="Link to Restore a plan or missing cuts">Link to this guide</a></details>
-<details id="feedback"><summary>Send feedback or report a bug</summary>
-<div class="walkthrough">
-  <figure>
-    <video controls playsinline preload="none" width="720" height="1280" aria-label="Send feedback or report a bug" poster="../assets/tutorials/feedback.webp">
-      <source src="../assets/tutorials/feedback.mp4" type="video/mp4">
-      <track kind="captions" srclang="en" label="English" src="../assets/tutorials/feedback.vtt">
-      <a href="../assets/tutorials/feedback.mp4">Watch the video</a>
-    </video>
-    <figcaption>Silent demo · <a href="../assets/tutorials/feedback.mp4" download>Download MP4</a></figcaption>
-  </figure>
-<ol>
-<li>In <strong>Settings</strong>, tap <strong>Send feedback</strong>, or open the <a href="../feedback/">feedback form</a>.</li>
-<li>Describe what you tapped, what you expected and what happened. Include the exact error if there was one. Leave out private footage and payment details.</li>
-<li>Add your email if you'd like a reply, then send the message.</li>
-</ol></div>
-<a class="permalink" href="#feedback" aria-label="Link to Send feedback or report a bug">Link to this guide</a></details>
-</section>
-        <p class="help">Still stuck? <a href="../feedback/">Send us a question</a> and include your email for a reply.</p>
-      </div>
+        <div class="topics"><section id="topic-record-import"><h2>Record &amp; import</h2><a href="#camera">Film hands-free, zoom or flip the camera</a><a href="#retouch">Adjust skin smoothing and teeth whitening</a><a href="#import">Import separate videos or combine clips</a><a href="#upload">Mix saved footage with a new recording</a><a href="#share-in">Send footage from Photos to Cutroom</a></section><section id="topic-auto-cut-editing"><h2>Auto Cut &amp; editing</h2><a href="#restore-a-word">Restore a clipped word or undo an edit</a><a href="#split">Trim, split or delete part of a clip</a><a href="#arrange">Move clips and add another take</a><a href="#captions">Add captions to your video</a><a href="#overlay">Put a text hook over the opening</a></section><section id="topic-remix"><h2>Remix</h2><a href="#remix-count">Choose how many remixes to make</a><a href="#remix-variety">Shuffle clips or turn a middle into a hook</a><a href="#reuse">Replace a take or reuse a batch</a></section><section id="topic-drafts-batches"><h2>Drafts &amp; batches</h2><a href="#drafts">Find, rename or duplicate a draft</a><a href="#batch-cut">Auto Cut several drafts at once</a><a href="#storage">Delete drafts and free up space</a></section><section id="topic-export-share"><h2>Export &amp; share</h2><a href="#background">Prepare exports while you work</a><a href="#share">Share to TikTok, Messages or AirDrop</a><a href="#google-drive">Save to Google Drive or change folders</a><a href="#batch-export">Export several videos at once</a><a href="#retry">Retry a failed upload or cut</a></section><section id="topic-plans-help"><h2>Plans &amp; help</h2><a href="#plans">Check your allowance or change plans</a><a href="#extra-cuts">Add 25 extra Auto Cuts</a><a href="#restore">Restore a plan or missing cuts</a><a href="#feedback">Send feedback or report a bug</a></section></div>
+      </details>
+      <p class="help">Need a hand? <a href="../feedback/">Ask a question</a></p>
     </div>
+    <article class="guide" id="first-video" tabindex="-1">
+<a class="back" href="#guides">All tutorials</a>
+<h1>Make your first video</h1>
+<p class="hint">7 steps · Look for the yellow outline.</p>
+<ol>
+<li><div><strong>Record a take.</strong> Open <strong>Camera</strong>, allow camera and microphone access if asked, then tap the red circle.</div><div class="shot" aria-hidden="true" style="aspect-ratio:402/246">
+        <img src="../assets/steps/record.jpg" alt="" loading="lazy" width="663" height="1442" style="top:-250.407%">
+        <span class="circle" style="left:50.000%;top:40.244%;width:27.363%;height:44.715%"></span>
+      </div></li>
+<li><div><strong>Stop recording.</strong> Tap the red square. To add another take, tap the red circle again.</div><div class="shot" aria-hidden="true" style="aspect-ratio:402/195">
+        <img src="../assets/steps/stop.jpg" alt="" loading="lazy" width="663" height="1442" style="top:-338.462%">
+        <span class="circle" style="left:50.000%;top:52.821%;width:26.866%;height:55.385%"></span>
+      </div></li>
+<li><div><strong>Review your takes.</strong> Tap the checkmark on the right to watch them together.</div><div class="shot" aria-hidden="true" style="aspect-ratio:402/245">
+        <img src="../assets/steps/review.jpg" alt="" loading="lazy" width="663" height="1442" style="top:-251.837%">
+        <span class="circle" style="left:87.313%;top:40.000%;width:15.672%;height:25.714%"></span>
+      </div></li>
+<li><div><strong>Choose Auto Cut</strong> to trim pauses and filler words. If prompted, allow speech recognition. To edit later, choose <strong>Save to Drafts</strong> instead.</div><div class="shot" aria-hidden="true" style="aspect-ratio:402/133">
+        <img src="../assets/steps/choose-cut.jpg" alt="" loading="lazy" width="663" height="1442" style="top:-545.113%">
+        <span class="box" style="left:73.881%;top:54.887%;width:47.761%;height:49.624%"></span>
+      </div></li>
+<li><div><strong>Open the finished video.</strong> In <strong>Drafts</strong>, tap your video when it says <strong>Cut</strong>. Press play to check the result.</div><div class="shot" aria-hidden="true" style="aspect-ratio:402/198">
+        <img src="../assets/steps/finished.jpg" alt="" loading="lazy" width="663" height="1442" style="top:-100.000%">
+        <span class="box" style="left:50.000%;top:59.091%;width:94.527%;height:57.576%"></span>
+      </div></li>
+<li><div><strong>Tap Export</strong> at the top right to open the sharing options.</div><div class="shot" aria-hidden="true" style="aspect-ratio:402/107">
+        <img src="../assets/steps/open-export.jpg" alt="" loading="lazy" width="663" height="1442" style="top:-47.664%">
+        <span class="box" style="left:84.328%;top:33.645%;width:26.866%;height:44.860%"></span>
+      </div></li>
+<li><div><strong>Tap Save to Photos</strong> and allow access if asked. Look for your video in the Cutroom album in Photos.</div><div class="shot" aria-hidden="true" style="aspect-ratio:402/173">
+        <img src="../assets/steps/save.jpg" alt="" loading="lazy" width="663" height="1442" style="top:-399.422%">
+        <span class="box" style="left:26.866%;top:67.630%;width:47.512%;height:31.792%"></span>
+      </div></li>
+</ol>
+<p class="tip">Already filmed your video? <a href="#import">Import it from Photos</a> or <a href="#auto-cut">open a draft and run Auto Cut</a>.</p>
+<a class="back" href="#guides">All tutorials</a></article>
+<article class="guide" id="camera" tabindex="-1">
+<a class="back" href="#guides">All tutorials</a>
+<h1>Film hands-free, zoom or flip the camera</h1>
+<ol>
+<li><div>In <strong>Camera</strong>, tap <strong>Flip</strong> to switch cameras before you record. Pinch the preview to zoom in or out.</div></li>
+<li><div>Tap <strong>Timer</strong> until you see the countdown you want. Tap record and get into position.</div></li>
+<li><div>Stop recording and tap the checkmark to review. To redo the last take, go back to the camera, delete the last take and record again. Tap <strong>Undo</strong> if you deleted it by mistake.</div></li>
+</ol>
+<p class="tip">Filming a product label? Turn off <strong>Settings &gt; Mirror front camera</strong> before you record so the writing reads correctly.</p>
+<a class="back" href="#guides">All tutorials</a></article>
+<article class="guide" id="retouch" tabindex="-1">
+<a class="back" href="#guides">All tutorials</a>
+<h1>Adjust skin smoothing and teeth whitening</h1>
+<ol>
+<li><div>Tap <strong>Retouch</strong> in Camera or open a draft and tap <strong>Retouch</strong> in the editor.</div></li>
+<li><div>Choose <strong>Smooth</strong> or <strong>Teeth</strong> and move the slider. Try a low setting first.</div></li>
+<li><div>In the editor, hold the comparison control to see the original. Tap <strong>Reset</strong> to clear the effect or <strong>Done</strong> to finish.</div></li>
+</ol>
+<a class="back" href="#guides">All tutorials</a></article>
+<article class="guide" id="import" tabindex="-1">
+<a class="back" href="#guides">All tutorials</a>
+<h1>Import separate videos or combine clips</h1>
+<ol>
+<li><div>Open <strong>Drafts</strong> and tap <strong>Import</strong>.</div></li>
+<li><div>Choose <strong>Each clip its own video</strong> for separate posts. Choose <strong>Merge clips into one video</strong> for one timeline.</div></li>
+<li><div>Select videos in Photos in the order you want them to play. Confirm your selection and open the new draft or drafts.</div></li>
+</ol>
+<p class="tip">To start a cut automatically, turn on <strong>Settings &gt; Cut on import</strong> before importing. Each draft that starts cutting uses an Auto Cut. Leave it off to review the footage first.</p>
+<a class="back" href="#guides">All tutorials</a></article>
+<article class="guide" id="upload" tabindex="-1">
+<a class="back" href="#guides">All tutorials</a>
+<h1>Mix saved footage with a new recording</h1>
+<ol>
+<li><div>Before filming in <strong>Camera</strong>, tap <strong>Upload</strong>. Choose the clips you want from Photos and wait for them to appear as takes.</div></li>
+<li><div>Record the next part on your iPhone. Tap the checkmark to play the imported clips and new recording together.</div></li>
+<li><div>Choose <strong>Save to Drafts</strong> or <strong>Auto Cut</strong>. To move the new recording to the beginning, <a href="#arrange">reorder the clips</a> in the editor.</div></li>
+</ol>
+<p class="tip">This also works in Remix. Tap <strong>Upload</strong> on an empty hook, middle or CTA to use a video you already filmed.</p>
+<a class="back" href="#guides">All tutorials</a></article>
+<article class="guide" id="share-in" tabindex="-1">
+<a class="back" href="#guides">All tutorials</a>
+<h1>Send footage from Photos to Cutroom</h1>
+<ol>
+<li><div>In Photos, select one video or several clips for a single video.</div></li>
+<li><div>Tap <strong>Share</strong>, choose <strong>Cutroom</strong> and wait for the confirmation. Check <strong>More</strong> if you don't see Cutroom.</div></li>
+<li><div>Open Cutroom and look in <strong>Drafts</strong>. Sharing this way automatically starts Auto Cut if you have an included cut available, even with <strong>Cut on import</strong> off. If you're out of included cuts, open the draft to review your options.</div></li>
+</ol>
+<p class="tip">To review the footage before spending a cut or make a separate draft per clip, turn off <strong>Cut on import</strong> and <a href="#import">import from Drafts</a> instead.</p>
+<a class="back" href="#guides">All tutorials</a></article>
+<article class="guide" id="auto-cut" tabindex="-1">
+<a class="back" href="#guides">All tutorials</a>
+<h1>Auto Cut your video</h1>
+<p class="hint">3 steps · Look for the yellow outline.</p>
+<ol>
+<li><div><strong>Open a draft.</strong> In <strong>Drafts</strong>, tap a video with clear English speech. If it's still in Photos, <a href="#import">import it first</a>.</div><div class="shot" aria-hidden="true" style="aspect-ratio:402/256">
+        <img src="../assets/steps/choose-draft.jpg" alt="" loading="lazy" width="663" height="1442" style="top:-237.891%">
+        <span class="box" style="left:50.000%;top:44.531%;width:95.025%;height:44.531%"></span>
+      </div></li>
+<li><div><strong>Tap Auto Cut</strong> below the timeline. The first time, allow speech recognition and wait for the speech files to download.</div><div class="shot" aria-hidden="true" style="aspect-ratio:402/244">
+        <img src="../assets/steps/cut.jpg" alt="" loading="lazy" width="663" height="1442" style="top:-252.049%">
+        <span class="box" style="left:10.697%;top:76.230%;width:18.159%;height:29.098%"></span>
+      </div></li>
+<li><div><strong>Listen to the edit.</strong> Tap play. If a word sounds clipped, <a href="#restore-a-word">drag the clip edge</a> to bring it back. Tap <strong>Undo</strong> to reverse the edit.</div><div class="shot" aria-hidden="true" style="aspect-ratio:402/244">
+        <img src="../assets/steps/play.jpg" alt="" loading="lazy" width="663" height="1442" style="top:-216.393%">
+        <span class="circle" style="left:50.000%;top:46.721%;width:12.189%;height:20.082%"></span>
+      </div></li>
+</ol>
+<p class="tip">If you see <strong>No voice found</strong>, check that you can hear speech in the original. You can still <a href="#split">edit manually</a>.</p>
+<a class="back" href="#guides">All tutorials</a></article>
+<article class="guide" id="restore-a-word" tabindex="-1">
+<a class="back" href="#guides">All tutorials</a>
+<h1>Restore a clipped word or undo an edit</h1>
+<ol>
+<li><div>Pause near the missing word. Pinch out on the timeline to see more detail and tap the piece next to the gap.</div></li>
+<li><div>Drag its edge outward. The dimmed frames show what was cut. Release when you've brought back enough sound.</div></li>
+<li><div>Play from just before the join. Use <strong>Undo</strong> or <strong>Redo</strong> to compare.</div></li>
+</ol>
+<p class="tip">To bring back the whole recording, open <strong>Cuts</strong> and choose <strong>Back to the original</strong>. Duplicate the draft first if you want to keep both versions.</p>
+<a class="back" href="#guides">All tutorials</a></article>
+<article class="guide" id="split" tabindex="-1">
+<a class="back" href="#guides">All tutorials</a>
+<h1>Trim, split or delete part of a clip</h1>
+<ol>
+<li><div>Tap a clip and drag an edge inward to shorten the beginning or end.</div></li>
+<li><div>To remove a mistake in the middle, slide the timeline until the playhead is at the start of the mistake. Tap <strong>Split</strong>.</div></li>
+<li><div>Move to the end of the mistake and tap <strong>Split</strong> again. Tap the piece between the two splits, then <strong>Delete</strong>.</div></li>
+<li><div>Play across the join. Tap <strong>Undo</strong> if you need another try.</div></li>
+</ol>
+<a class="back" href="#guides">All tutorials</a></article>
+<article class="guide" id="arrange" tabindex="-1">
+<a class="back" href="#guides">All tutorials</a>
+<h1>Move clips and add another take</h1>
+<ol>
+<li><div>Press and hold a piece of the timeline until the strip shrinks. Drag the piece to its new position and release.</div></li>
+<li><div>To add footage, tap <strong>+</strong> at the end of the strip. Choose <strong>Film another take</strong> or <strong>Choose from Photos</strong>.</div></li>
+<li><div>Move the new clip into place and play the transition. Tap <strong>Undo</strong> to reverse a move.</div></li>
+</ol>
+<a class="back" href="#guides">All tutorials</a></article>
+<article class="guide" id="captions" tabindex="-1">
+<a class="back" href="#guides">All tutorials</a>
+<h1>Add captions to your video</h1>
+<ol>
+<li><div>Run <strong>Auto Cut</strong> so Cutroom has words to display.</div></li>
+<li><div>Tap <strong>Captions</strong> and choose <strong>Bold</strong>, <strong>Clean</strong> or <strong>Karaoke</strong>. Play the preview to check the words and timing.</div></li>
+<li><div>Export to include the captions in the video. To make a second copy without captions, choose <strong>Off</strong> and export again.</div></li>
+</ol>
+<a class="back" href="#guides">All tutorials</a></article>
+<article class="guide" id="overlay" tabindex="-1">
+<a class="back" href="#guides">All tutorials</a>
+<h1>Put a text hook over the opening</h1>
+<ol>
+<li><div>After Auto Cut, tap <strong>Overlay</strong>. Play from the beginning to see the suggested line.</div></li>
+<li><div>Tap <strong>Overlay</strong> again. Choose <strong>Try another</strong> for a different suggestion, or <strong>Edit text</strong> to write your own. Tap <strong>Save</strong>.</div></li>
+<li><div>Choose <strong>Remove</strong> to clear the line. To add one automatically on future cuts, turn on <strong>Hook text on every cut</strong> in Settings.</div></li>
+</ol>
+<a class="back" href="#guides">All tutorials</a></article>
+<article class="guide" id="remix" tabindex="-1">
+<a class="back" href="#guides">All tutorials</a>
+<h1>Make your first Remix</h1>
+<p class="hint">7 steps · Look for the yellow outline.</p>
+<ol>
+<li><div>Tap <strong>Remix</strong> at the bottom of the screen. You'll film two openings, one middle and one ending.</div><div class="shot" aria-hidden="true" style="aspect-ratio:402/136">
+        <img src="../assets/steps/remix-tab.jpg" alt="" loading="lazy" width="663" height="1442" style="top:-538.235%">
+        <span class="box" style="left:39.303%;top:66.176%;width:20.398%;height:51.471%"></span>
+      </div></li>
+<li><div><strong>Record two openings.</strong> Tap the red circle, say your opening line and stop. Tap <strong>Next hook</strong> before recording a different opening.</div><div class="shot" aria-hidden="true" style="aspect-ratio:402/248">
+        <img src="../assets/steps/hook.jpg" alt="" loading="lazy" width="663" height="1442" style="top:-247.581%">
+        <span class="box" style="left:19.652%;top:40.323%;width:21.891%;height:32.258%"></span>
+      </div></li>
+<li><div><strong>Film the middle.</strong> After the second opening, tap the red arrow. Record the main part of your video once, then stop.</div><div class="shot" aria-hidden="true" style="aspect-ratio:402/240">
+        <img src="../assets/steps/middle.jpg" alt="" loading="lazy" width="663" height="1442" style="top:-259.167%">
+        <span class="circle" style="left:87.313%;top:38.750%;width:15.672%;height:26.250%"></span>
+      </div></li>
+<li><div><strong>Record an ending.</strong> Tap the arrow again to move to <strong>CTAs</strong>. Record a call to action like "Save this for later." Tap the red square to stop.</div><div class="shot" aria-hidden="true" style="aspect-ratio:402/240">
+        <img src="../assets/steps/ending.jpg" alt="" loading="lazy" width="663" height="1442" style="top:-259.167%">
+        <span class="circle" style="left:87.313%;top:38.750%;width:15.672%;height:26.250%"></span>
+      </div></li>
+<li><div><strong>Review your options.</strong> Tap the sparkles on the right to open <strong>Ready to remix</strong>.</div><div class="shot" aria-hidden="true" style="aspect-ratio:402/240">
+        <img src="../assets/steps/ready.jpg" alt="" loading="lazy" width="663" height="1442" style="top:-259.167%">
+        <span class="circle" style="left:87.313%;top:38.750%;width:15.672%;height:26.250%"></span>
+      </div></li>
+<li><div><strong>Choose 2 remixes.</strong> Drag the slider to 2 or tap the blue number to type it in. Your maximum depends on your clips and settings. Check the Auto Cut count.</div><div class="shot" aria-hidden="true" style="aspect-ratio:402/251">
+        <img src="../assets/steps/count.jpg" alt="" loading="lazy" width="663" height="1442" style="top:-44.622%">
+        <span class="box" style="left:50.000%;top:41.833%;width:88.557%;height:39.044%"></span>
+      </div></li>
+<li><div><strong>Tap Make 2 remixes.</strong> Cutroom creates two separate drafts. When they're ready, tap <strong>Open Drafts</strong> to watch them.</div><div class="shot" aria-hidden="true" style="aspect-ratio:402/144">
+        <img src="../assets/steps/count.jpg" alt="" loading="lazy" width="663" height="1442" style="top:-500.000%">
+        <span class="box" style="left:50.000%;top:26.389%;width:95.274%;height:45.139%"></span>
+      </div></li>
+</ol>
+<p class="tip">Want more versions? <a href="#remix-count">See how to change the count</a> or <a href="#remix-variety">try a different clip order</a>.</p>
+<a class="back" href="#guides">All tutorials</a></article>
+<article class="guide" id="remix-count" tabindex="-1">
+<a class="back" href="#guides">All tutorials</a>
+<h1>Choose how many remixes to make</h1>
+<ol>
+<li><div>On <strong>Ready to remix</strong>, drag the slider or tap the number, enter an exact count and tap <strong>Set count</strong>.</div></li>
+<li><div>Check <strong>Selected variations</strong>. The starting count is 15, or fewer if you filmed fewer combinations. With just one combination, film another version to get more choices.</div></li>
+<li><div>Check the Auto Cut count before you tap <strong>Make</strong>. Reduce the count if you want to save cuts for later.</div></li>
+</ol>
+<p class="tip">Free and Starter share three free Remix sessions that use no Auto Cuts. Once you use all three, you need Pro or Unlimited to make more. On Pro, each variation uses one Auto Cut. Unlimited has no cut limit.</p>
+<a class="back" href="#guides">All tutorials</a></article>
+<article class="guide" id="remix-variety" tabindex="-1">
+<a class="back" href="#guides">All tutorials</a>
+<h1>Shuffle clips or turn a middle into a hook</h1>
+<ol>
+<li><div>Film at least two clips in the same middle. Stop and start recording between clips, without tapping <strong>Next middle</strong>.</div></li>
+<li><div>In <strong>Ready to remix</strong>, look under <strong>Clip variety</strong>. Turn on <strong>Shuffle middle clips</strong> to try different orders or <strong>Middle clip as hook</strong> to start with a clip from the demonstration.</div></li>
+<li><div>Review the combinations. If your steps need to stay in order, leave shuffling off. Check your count again before tapping <strong>Make</strong>.</div></li>
+</ol>
+<a class="back" href="#guides">All tutorials</a></article>
+<article class="guide" id="reuse" tabindex="-1">
+<a class="back" href="#guides">All tutorials</a>
+<h1>Replace a take or reuse a batch</h1>
+<ol>
+<li><div>Before making drafts, tap a part under <strong>Filmed parts</strong> to preview its versions. Use <strong>Edit</strong> to change clips or <strong>Film new</strong> to add another version.</div></li>
+<li><div>After the batch, choose <strong>Reuse these takes</strong> to make another set from the same footage.</div></li>
+<li><div>Choose <strong>New remix</strong> for a fresh recording. In 1.2.1, check that the drafts you want are saved first. Starting over can remove unused takes.</div></li>
+</ol>
+<a class="back" href="#guides">All tutorials</a></article>
+<article class="guide" id="drafts" tabindex="-1">
+<a class="back" href="#guides">All tutorials</a>
+<h1>Find, rename or duplicate a draft</h1>
+<ol>
+<li><div>Open <strong>Drafts</strong>. Search for part of a title or tap a status filter. Clear search and choose <strong>All</strong> to see everything again.</div></li>
+<li><div>Press and hold a draft. Tap <strong>Rename</strong>, enter a title and tap <strong>Save</strong>. You can replace a suggested title the same way.</div></li>
+<li><div>Choose <strong>Duplicate</strong> before trying a different edit. Open the copy to make your changes.</div></li>
+</ol>
+<p class="tip">On supported iPhones, enable Apple Intelligence in iPhone Settings for automatic title suggestions. Auto Cut works without it.</p>
+<a class="back" href="#guides">All tutorials</a></article>
+<article class="guide" id="batch-cut" tabindex="-1">
+<a class="back" href="#guides">All tutorials</a>
+<h1>Auto Cut several drafts at once</h1>
+<ol>
+<li><div>On Pro or Unlimited, open <strong>Drafts</strong> and tap <strong>Select</strong>. Pick the uncut videos you want or filter the list and tap <strong>Select All</strong>.</div></li>
+<li><div>Tap <strong>Auto Cut</strong>. Review how many cuts the batch needs. Reduce the selection if it exceeds your remaining allowance.</div></li>
+<li><div>Follow progress in <strong>Drafts</strong>. Open a finished video to check it before <a href="#batch-export">exporting the batch</a>.</div></li>
+</ol>
+<a class="back" href="#guides">All tutorials</a></article>
+<article class="guide" id="storage" tabindex="-1">
+<a class="back" href="#guides">All tutorials</a>
+<h1>Delete drafts and free up space</h1>
+<ol>
+<li><div>Check that each finished video plays in Photos or Drive before deleting its draft. An exported video won't give you the editable timeline back.</div></li>
+<li><div>To clear temporary renders and keep the projects, go to <strong>Settings &gt; Storage &gt; Delete exported files</strong>. Cutroom can render them again.</div></li>
+<li><div>To remove projects, use <strong>Drafts &gt; Select</strong>, pick the drafts and tap <strong>Delete</strong>. Check the count before confirming. <strong>Delete exported drafts</strong> in Settings removes exported projects in bulk.</div></li>
+</ol>
+<p class="tip">If <strong>Copy videos from Photos</strong> is off, keep the originals in Photos. Deleting an original can break a draft that depends on it.</p>
+<a class="back" href="#guides">All tutorials</a></article>
+<article class="guide" id="photos" tabindex="-1">
+<a class="back" href="#guides">All tutorials</a>
+<h1>Export your video</h1>
+<p class="hint">4 steps · Look for the yellow outline.</p>
+<ol>
+<li><div><strong>Open the video in Drafts.</strong> Play it once to check the sound and captions, then tap <strong>Export</strong> at the top right.</div><div class="shot" aria-hidden="true" style="aspect-ratio:402/107">
+        <img src="../assets/steps/open-export.jpg" alt="" loading="lazy" width="663" height="1442" style="top:-47.664%">
+        <span class="box" style="left:84.328%;top:33.645%;width:26.866%;height:44.860%"></span>
+      </div></li>
+<li><div><strong>Choose a quality.</strong> Use <strong>1080p</strong> for detail or <strong>720p</strong> for a smaller file. For 4K, you need 4K footage and Pro or Unlimited.</div><div class="shot" aria-hidden="true" style="aspect-ratio:402/162">
+        <img src="../assets/steps/save.jpg" alt="" loading="lazy" width="663" height="1442" style="top:-250.000%">
+        <span class="box" style="left:50.000%;top:56.173%;width:95.025%;height:45.062%"></span>
+      </div></li>
+<li><div><strong>Tap Save to Photos</strong> at the bottom left. Allow access to Photos if asked.</div><div class="shot" aria-hidden="true" style="aspect-ratio:402/173">
+        <img src="../assets/steps/save.jpg" alt="" loading="lazy" width="663" height="1442" style="top:-399.422%">
+        <span class="box" style="left:26.866%;top:67.630%;width:47.512%;height:31.792%"></span>
+      </div></li>
+<li><div><strong>Wait for Saved to Photos.</strong> Open the Photos app and look in the <strong>Cutroom</strong> album.</div><div class="shot" aria-hidden="true" style="aspect-ratio:402/129">
+        <img src="../assets/steps/saved.jpg" alt="" loading="lazy" width="663" height="1442" style="top:-251.938%">
+        <span class="box" style="left:50.000%;top:67.442%;width:49.005%;height:32.558%"></span>
+      </div></li>
+</ol>
+<p class="tip">You can also <a href="#google-drive">save to Google Drive</a>, <a href="#share">share to TikTok</a> or <a href="#batch-export">export several drafts</a>.</p>
+<a class="back" href="#guides">All tutorials</a></article>
+<article class="guide" id="background" tabindex="-1">
+<a class="back" href="#guides">All tutorials</a>
+<h1>Prepare exports while you work</h1>
+<ol>
+<li><div>Choose your usual <strong>Quality</strong> under <strong>Settings &gt; Export</strong> before you cut.</div></li>
+<li><div>Run Auto Cut or make your remixes. When your iPhone has capacity, Cutroom prepares a video file in the background. You can keep filming.</div></li>
+<li><div>Open <strong>Export</strong> and keep the same quality to use the prepared file. Changing the edit or resolution may mean waiting for a new render.</div></li>
+</ol>
+<p class="tip">You still choose where to send the finished video. A prepared file stays in Cutroom until you save or share it.</p>
+<a class="back" href="#guides">All tutorials</a></article>
+<article class="guide" id="share" tabindex="-1">
+<a class="back" href="#guides">All tutorials</a>
+<h1>Share to TikTok, Messages or AirDrop</h1>
+<ol>
+<li><div>Tap <strong>Export</strong> and choose <strong>Share</strong>. Pick the destination in the iPhone share sheet.</div></li>
+<li><div>If TikTok isn't listed, tap <strong>Save to Photos</strong> instead. Open TikTok and select the saved video from your library.</div></li>
+<li><div>Review the post in TikTok and choose whether to save a draft or publish it. Exporting in Cutroom does not post it for you.</div></li>
+</ol>
+<a class="back" href="#guides">All tutorials</a></article>
+<article class="guide" id="google-drive" tabindex="-1">
+<a class="back" href="#guides">All tutorials</a>
+<h1>Save to Google Drive or change folders</h1>
+<ol>
+<li><div>Go to <strong>Settings &gt; Google Drive</strong> and tap <strong>Connect Google Drive</strong>. Sign in and check the account and folder shown. The default folder is <strong>Cutroom</strong>.</div></li>
+<li><div>For a different destination, tap <strong>Change folder</strong> or <strong>Choose folder</strong>. Open a folder Cutroom created, or tap the new folder button, name it and tap <strong>Create</strong>. Confirm with <strong>Save to</strong> and the folder name.</div></li>
+<li><div>Open a draft and tap <strong>Export &gt; Save to Google Drive</strong>. If you signed in from Export and only see a setup confirmation, tap <strong>Save to Google Drive</strong> again to upload.</div></li>
+<li><div>Wait for confirmation, then check the file in Drive. Cutroom remembers the destination. To switch accounts, use <strong>Disconnect Google Drive</strong> in Settings and reconnect.</div></li>
+</ol>
+<p class="tip">Only folders Cutroom creates appear in the picker. To use an existing folder you made elsewhere, move the finished file in Google Drive.</p>
+<a class="back" href="#guides">All tutorials</a></article>
+<article class="guide" id="batch-export" tabindex="-1">
+<a class="back" href="#guides">All tutorials</a>
+<h1>Export several videos at once</h1>
+<ol>
+<li><div>On Pro or Unlimited, open <strong>Drafts</strong>. Filter or search first, tap <strong>Select</strong>, then choose videos or tap <strong>Select All</strong> for the visible list.</div></li>
+<li><div>Check the selection count. Tap <strong>Photos</strong> or <strong>Drive</strong>. If Drive setup opens, finish it and tap <strong>Drive</strong> again to start the upload.</div></li>
+<li><div>Follow the progress card. Check the destination before deleting any drafts. If a video failed, <a href="#retry">retry just that video</a>.</div></li>
+</ol>
+<a class="back" href="#guides">All tutorials</a></article>
+<article class="guide" id="retry" tabindex="-1">
+<a class="back" href="#guides">All tutorials</a>
+<h1>Retry a failed upload or cut</h1>
+<ol>
+<li><div>Check the error in <strong>Drafts</strong>. For a Drive upload, check your connection, the account and the destination folder in Settings.</div></li>
+<li><div>Check Drive for a completed copy before retrying. If the file is missing, open the draft and play the edit. If it sounds right, tap <strong>Export &gt; Save to Google Drive</strong> again.</div></li>
+<li><div>If Auto Cut itself failed, open the draft and tap <strong>Try again</strong>. For a problem that keeps happening, <a href="#feedback">send feedback</a> with the exact message.</div></li>
+</ol>
+<a class="back" href="#guides">All tutorials</a></article>
+<article class="guide" id="plans" tabindex="-1">
+<a class="back" href="#guides">All tutorials</a>
+<h1>Check your allowance or change plans</h1>
+<ol>
+<li><div>Open <strong>Settings &gt; Plan</strong> to see your current plan and usage. You start with three free Auto Cuts. Starter includes 60 per month, Pro includes 200 and Unlimited has no monthly cut limit.</div></li>
+<li><div>Tap <strong>Upgrade</strong> if available, or <strong>Manage subscription</strong> for an existing plan. Compare monthly and yearly options. If Apple offers a yearly trial, it includes plan access from day one.</div></li>
+<li><div>Check the price and start date on Apple's confirmation screen before you confirm. Return to Settings to see the active plan. A future switch date means the current plan stays active until then.</div></li>
+</ol>
+<p class="tip">To cancel renewal, open <strong>Manage subscription</strong> or go to <strong>iPhone Settings &gt; your name &gt; Subscriptions &gt; Cutroom</strong> and follow Apple's prompts.</p>
+<a class="back" href="#guides">All tutorials</a></article>
+<article class="guide" id="extra-cuts" tabindex="-1">
+<a class="back" href="#guides">All tutorials</a>
+<h1>Add 25 extra Auto Cuts</h1>
+<ol>
+<li><div>On paid Starter or Pro, go online and open <strong>Settings</strong>. Check how many extra cuts you already have.</div></li>
+<li><div>Tap <strong>Add 25 Auto Cuts</strong> and review the one-time price before confirming. You can also add a pack when a batch needs more cuts.</div></li>
+<li><div>Cutroom uses your included cuts first. When prompted, check the number of saved extras and choose <strong>Use</strong> to apply them. Using a saved cut doesn't buy another pack.</div></li>
+</ol>
+<p class="tip">Extras never expire or unlock Remix. They stay saved through plan changes and cancellation. You need an internet connection to use them. If a pack is missing, <a href="#restore">sync your balance</a> before buying anything else.</p>
+<a class="back" href="#guides">All tutorials</a></article>
+<article class="guide" id="restore" tabindex="-1">
+<a class="back" href="#guides">All tutorials</a>
+<h1>Restore a plan or missing cuts</h1>
+<ol>
+<li><div>Connect to the internet and check that you're using the Apple Account you used to buy the plan or pack.</div></li>
+<li><div>Open <strong>Cutroom &gt; Settings &gt; Restore purchases</strong>. Wait for the result and check your plan and extra cuts again.</div></li>
+<li><div>If the purchase is still missing, check your Apple subscription status and <a href="../support/">contact support</a>. Don't buy the same plan or pack again to fix it.</div></li>
+</ol>
+<a class="back" href="#guides">All tutorials</a></article>
+<article class="guide" id="feedback" tabindex="-1">
+<a class="back" href="#guides">All tutorials</a>
+<h1>Send feedback or report a bug</h1>
+<ol>
+<li><div>In <strong>Settings</strong>, tap <strong>Send feedback</strong>, or open the <a href="../feedback/">feedback form</a>.</div></li>
+<li><div>Describe what you tapped, what you expected and what happened. Include the exact error if there was one. Leave out private footage and payment details.</div></li>
+<li><div>Add your email if you'd like a reply, then send the message.</div></li>
+</ol>
+<a class="back" href="#guides">All tutorials</a></article>
   </main>
   <footer>
     <div class="footer-inner">
